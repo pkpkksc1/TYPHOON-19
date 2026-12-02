@@ -7,7 +7,7 @@
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
     "impact": "2026-12-02T08:49:35.106141+00:00",
-    "weather": "2026-12-02T08:49:36.630356+00:00"
+    "weather": "2026-12-02T12:34:04.322611+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -28,7 +28,7 @@
     "SUZHOU": {
       "code": "SUZHOU",
       "name_ko": "쑤저우",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -45,24 +45,24 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 16:45",
-        "current_rain_mm": 0.0,
-        "current_wind_mps": 2.1,
+        "current_last_updated": "2026-12-02 20:30",
+        "current_rain_mm": 0.02,
+        "current_wind_mps": 2.3,
         "max_72h_rain_mm": 0.02,
-        "max_72h_rain_time": "2026-12-02 20:00",
+        "max_72h_rain_time": "2026-12-02 20:30",
         "max_72h_wind_mps": 5.1,
         "max_72h_wind_time": "2026-12-04 11:00"
       },
       "score_detail": {
         "distance": 0,
-        "rain": 0,
+        "rain": 3,
         "wind": 0
       }
     },
     "PVG": {
       "code": "PVG",
       "name_ko": "푸동 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -79,9 +79,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 16:45",
-        "current_rain_mm": 0.0,
-        "current_wind_mps": 2.7,
+        "current_last_updated": "2026-12-02 20:15",
+        "current_rain_mm": 0.01,
+        "current_wind_mps": 1.9,
         "max_72h_rain_mm": 0.05,
         "max_72h_rain_time": "2026-12-04 17:00",
         "max_72h_wind_mps": 4.6,
@@ -89,7 +89,7 @@
       },
       "score_detail": {
         "distance": 0,
-        "rain": 0,
+        "rain": 3,
         "wind": 0
       }
     },
@@ -113,9 +113,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 17:30",
-        "current_rain_mm": 0.01,
-        "current_wind_mps": 1.1,
+        "current_last_updated": "2026-12-02 21:30",
+        "current_rain_mm": 0.36,
+        "current_wind_mps": 2.1,
         "max_72h_rain_mm": 0.77,
         "max_72h_rain_time": "2026-12-03 03:00",
         "max_72h_wind_mps": 6.3,
@@ -147,9 +147,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 16:45",
+        "current_last_updated": "2026-12-02 20:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 4.8,
+        "current_wind_mps": 3.7,
         "max_72h_rain_mm": 0.93,
         "max_72h_rain_time": "2026-12-03 11:00",
         "max_72h_wind_mps": 5.5,
@@ -181,9 +181,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 15:30",
-        "current_rain_mm": 0.09,
-        "current_wind_mps": 2.7,
+        "current_last_updated": "2026-12-02 19:15",
+        "current_rain_mm": 0.01,
+        "current_wind_mps": 3.2,
         "max_72h_rain_mm": 0.17,
         "max_72h_rain_time": "2026-12-02 12:00",
         "max_72h_wind_mps": 4.0,
@@ -215,9 +215,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-02 16:45",
+        "current_last_updated": "2026-12-02 20:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 5.0,
+        "current_wind_mps": 2.0,
         "max_72h_rain_mm": 0.37,
         "max_72h_rain_time": "2026-12-03 17:00",
         "max_72h_wind_mps": 6.2,
@@ -240,7 +240,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "인천 국제공항 낮음 (특이 위험요소 낮음)",
+      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -266,7 +266,7 @@
     {
       "code": "SUZHOU_PVG_CRK",
       "name_ko": "쑤저우 → PVG → 클락",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -282,7 +282,7 @@
     {
       "code": "SUZHOU_PVG_MNL",
       "name_ko": "쑤저우 → PVG → 마닐라",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-02T08:49:36.684203+00:00"
+  "generated_at_utc": "2026-12-02T14:01:43.086303+00:00"
 }
