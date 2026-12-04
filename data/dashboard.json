@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-04T10:13:16.392176+00:00",
+  "generated_at_utc": "2026-12-04T16:53:40.161924+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-04T09:17:02.021976+00:00",
-    "risk": "2026-12-04T09:17:02.080278+00:00"
+    "weather": "2026-12-04T16:53:40.026486+00:00",
+    "risk": "2026-12-04T16:53:40.083215+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-04T09:17:02.021976+00:00",
-    "impact_updated_at_utc": "2026-12-04T09:17:00.430818+00:00",
-    "risk_updated_at_utc": "2026-12-04T09:17:02.080278+00:00",
+    "weather_updated_at_utc": "2026-12-04T16:53:40.026486+00:00",
+    "impact_updated_at_utc": "2026-12-04T16:53:38.133994+00:00",
+    "risk_updated_at_utc": "2026-12-04T16:53:40.083215+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,13 +57,13 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 17:15",
+        "last_updated": "2026-12-05 00:45",
         "rain_mm": 0.0,
-        "wind_mps": 3.6
+        "wind_mps": 4.1
       },
       "forecast_72h": {
-        "max_rain_mm": 0.28,
-        "max_rain_time": "2026-12-06 23:00",
+        "max_rain_mm": 2.71,
+        "max_rain_time": "2026-12-07 05:00",
         "max_wind_mps": 5.3,
         "max_wind_time": "2026-12-05 08:00"
       }
@@ -84,15 +84,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 17:00",
+        "last_updated": "2026-12-05 00:45",
         "rain_mm": 0.0,
-        "wind_mps": 3.5
+        "wind_mps": 4.1
       },
       "forecast_72h": {
-        "max_rain_mm": 1.28,
-        "max_rain_time": "2026-12-04 20:00",
-        "max_wind_mps": 5.1,
-        "max_wind_time": "2026-12-04 13:00"
+        "max_rain_mm": 4.22,
+        "max_rain_time": "2026-12-07 05:00",
+        "max_wind_mps": 4.9,
+        "max_wind_time": "2026-12-05 08:00"
       }
     },
     "ICN": {
@@ -111,20 +111,20 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 18:00",
+        "last_updated": "2026-12-05 01:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.4
+        "wind_mps": 1.3
       },
       "forecast_72h": {
-        "max_rain_mm": 9.82,
+        "max_rain_mm": 9.27,
         "max_rain_time": "2026-12-05 15:00",
-        "max_wind_mps": 6.0,
-        "max_wind_time": "2026-12-05 15:00"
+        "max_wind_mps": 5.9,
+        "max_wind_time": "2026-12-05 14:00"
       }
     },
     "MNL": {
       "name_ko": "마닐라 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -138,20 +138,20 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 17:00",
-        "rain_mm": 0.0,
-        "wind_mps": 5.3
+        "last_updated": "2026-12-05 00:45",
+        "rain_mm": 0.01,
+        "wind_mps": 4.1
       },
       "forecast_72h": {
-        "max_rain_mm": 0.08,
-        "max_rain_time": "2026-12-05 11:00",
-        "max_wind_mps": 6.6,
-        "max_wind_time": "2026-12-05 14:00"
+        "max_rain_mm": 0.01,
+        "max_rain_time": "2026-12-05 00:45",
+        "max_wind_mps": 6.7,
+        "max_wind_time": "2026-12-05 13:00"
       }
     },
     "HAN": {
       "name_ko": "하노이 노이바이 국제공항",
-      "score": 23,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -165,9 +165,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 16:00",
-        "rain_mm": 0.01,
-        "wind_mps": 3.5
+        "last_updated": "2026-12-04 23:45",
+        "rain_mm": 0.0,
+        "wind_mps": 2.7
       },
       "forecast_72h": {
         "max_rain_mm": 0.02,
@@ -178,7 +178,7 @@
     },
     "CRK": {
       "name_ko": "클락 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -192,15 +192,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-04 17:00",
-        "rain_mm": 0.0,
-        "wind_mps": 4.7
+        "last_updated": "2026-12-05 00:45",
+        "rain_mm": 0.01,
+        "wind_mps": 2.1
       },
       "forecast_72h": {
         "max_rain_mm": 0.17,
-        "max_rain_time": "2026-12-04 11:00",
-        "max_wind_mps": 7.8,
-        "max_wind_time": "2026-12-04 14:00"
+        "max_rain_time": "2026-12-05 11:00",
+        "max_wind_mps": 7.1,
+        "max_wind_time": "2026-12-05 14:00"
       }
     }
   },
@@ -218,7 +218,7 @@
     {
       "code": "SUZHOU_PVG_HAN",
       "name_ko": "쑤저우 → PVG → 하노이",
-      "score": 23,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -228,22 +228,22 @@
     {
       "code": "SUZHOU_PVG_CRK",
       "name_ko": "쑤저우 → PVG → 클락",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)"
+      "reason_ko": "클락 국제공항 낮음 (특이 위험요소 낮음)"
     },
     {
       "code": "SUZHOU_PVG_MNL",
       "name_ko": "쑤저우 → PVG → 마닐라",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)"
+      "reason_ko": "마닐라 국제공항 낮음 (특이 위험요소 낮음)"
     },
     {
       "code": "ICN_PVG",
