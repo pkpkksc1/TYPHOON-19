@@ -7,7 +7,7 @@
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
     "impact": "2026-12-04T16:53:38.133994+00:00",
-    "weather": "2026-12-04T16:53:40.026486+00:00"
+    "weather": "2026-12-04T17:37:14.455612+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -45,7 +45,7 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-05 00:45",
+        "current_last_updated": "2026-12-05 01:30",
         "current_rain_mm": 0.0,
         "current_wind_mps": 4.1,
         "max_72h_rain_mm": 2.71,
@@ -79,7 +79,7 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-05 00:45",
+        "current_last_updated": "2026-12-05 01:30",
         "current_rain_mm": 0.0,
         "current_wind_mps": 4.1,
         "max_72h_rain_mm": 4.22,
@@ -113,9 +113,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-05 01:45",
+        "current_last_updated": "2026-12-05 02:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 1.3,
+        "current_wind_mps": 1.9,
         "max_72h_rain_mm": 9.27,
         "max_72h_rain_time": "2026-12-05 15:00",
         "max_72h_wind_mps": 5.9,
@@ -147,11 +147,11 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-05 00:45",
+        "current_last_updated": "2026-12-05 01:30",
         "current_rain_mm": 0.01,
         "current_wind_mps": 4.1,
         "max_72h_rain_mm": 0.01,
-        "max_72h_rain_time": "2026-12-05 00:45",
+        "max_72h_rain_time": "2026-12-05 01:30",
         "max_72h_wind_mps": 6.7,
         "max_72h_wind_time": "2026-12-05 13:00"
       },
@@ -181,11 +181,11 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-04 23:45",
+        "current_last_updated": "2026-12-05 00:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 2.7,
-        "max_72h_rain_mm": 0.02,
-        "max_72h_rain_time": "2026-12-04 12:00",
+        "current_wind_mps": 2.4,
+        "max_72h_rain_mm": 0.01,
+        "max_72h_rain_time": "2026-12-05 04:00",
         "max_72h_wind_mps": 4.8,
         "max_72h_wind_time": "2026-12-05 19:00"
       },
@@ -215,7 +215,7 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-05 00:45",
+        "current_last_updated": "2026-12-05 01:30",
         "current_rain_mm": 0.01,
         "current_wind_mps": 2.1,
         "max_72h_rain_mm": 0.17,
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-04T16:53:40.083215+00:00"
+  "generated_at_utc": "2026-12-04T18:15:22.388004+00:00"
 }
