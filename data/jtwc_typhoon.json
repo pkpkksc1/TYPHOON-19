@@ -1,11 +1,15 @@
 {
   "parser_version": "1.0",
-  "generated_at_utc": "2026-12-05T23:09:55.539785Z",
+  "generated_at_utc": "2026-12-06T01:12:25.466182Z",
   "source": "NOAA/NWS public relay of JTWC tropical cyclone warnings",
   "source_note": "JTWC maximum sustained winds are one-minute averages. JTWC wind radii are valid over open water only.",
   "active_count": 0,
   "storms": [],
   "errors": [
+    {
+      "bulletin": "WTPN31",
+      "error": "The read operation timed out"
+    },
     {
       "bulletin": "WTPN36",
       "error": "HTTP Error 404: Not Found"
