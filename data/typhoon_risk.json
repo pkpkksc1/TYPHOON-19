@@ -6,8 +6,8 @@
   "note_ko": "내부 물류 판단용 위험도입니다. 태풍 최접근 거리 + WeatherAPI 현재 강수/현재 풍속을 사용합니다. 72시간 최대 강수/풍속은 전망 표시용이며 위험점수에는 사용하지 않습니다. 공항 공식 결항/지연 기준이 아닙니다.",
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
-    "impact": "2026-12-08T07:35:18.450405+00:00",
-    "weather": "2026-12-08T07:35:20.776583+00:00"
+    "impact": "2026-12-08T08:32:42.418540+00:00",
+    "weather": "2026-12-08T08:32:43.989272+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -28,7 +28,7 @@
     "SUZHOU": {
       "code": "SUZHOU",
       "name_ko": "쑤저우",
-      "score": 3,
+      "score": 0,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -45,8 +45,8 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 15:15",
-        "current_rain_mm": 0.01,
+        "current_last_updated": "2026-12-08 16:15",
+        "current_rain_mm": 0.0,
         "current_wind_mps": 4.5,
         "max_72h_rain_mm": 1.79,
         "max_72h_rain_time": "2026-12-08 04:00",
@@ -55,7 +55,7 @@
       },
       "score_detail": {
         "distance": 0,
-        "rain": 3,
+        "rain": 0,
         "wind": 0
       }
     },
@@ -79,9 +79,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 15:30",
+        "current_last_updated": "2026-12-08 16:15",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 4.5,
+        "current_wind_mps": 4.3,
         "max_72h_rain_mm": 1.02,
         "max_72h_rain_time": "2026-12-08 08:00",
         "max_72h_wind_mps": 4.6,
@@ -113,9 +113,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 16:30",
-        "current_rain_mm": 0.03,
-        "current_wind_mps": 4.1,
+        "current_last_updated": "2026-12-08 17:30",
+        "current_rain_mm": 0.01,
+        "current_wind_mps": 3.7,
         "max_72h_rain_mm": 1.51,
         "max_72h_rain_time": "2026-12-08 10:00",
         "max_72h_wind_mps": 4.7,
@@ -147,13 +147,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 15:30",
+        "current_last_updated": "2026-12-08 16:15",
         "current_rain_mm": 0.02,
-        "current_wind_mps": 3.9,
-        "max_72h_rain_mm": 0.49,
+        "current_wind_mps": 4.5,
+        "max_72h_rain_mm": 0.34,
         "max_72h_rain_time": "2026-12-08 11:00",
-        "max_72h_wind_mps": 6.2,
-        "max_72h_wind_time": "2026-12-09 15:00"
+        "max_72h_wind_mps": 6.0,
+        "max_72h_wind_time": "2026-12-09 17:00"
       },
       "score_detail": {
         "distance": 0,
@@ -181,12 +181,12 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 14:15",
+        "current_last_updated": "2026-12-08 15:15",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 1.8,
-        "max_72h_rain_mm": 0.35,
-        "max_72h_rain_time": "2026-12-10 08:00",
-        "max_72h_wind_mps": 4.2,
+        "current_wind_mps": 2.2,
+        "max_72h_rain_mm": 0.36,
+        "max_72h_rain_time": "2026-12-10 07:00",
+        "max_72h_wind_mps": 4.3,
         "max_72h_wind_time": "2026-12-10 10:00"
       },
       "score_detail": {
@@ -215,12 +215,12 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-08 15:30",
-        "current_rain_mm": 0.23,
-        "current_wind_mps": 3.8,
-        "max_72h_rain_mm": 0.26,
-        "max_72h_rain_time": "2026-12-08 14:00",
-        "max_72h_wind_mps": 5.6,
+        "current_last_updated": "2026-12-08 16:30",
+        "current_rain_mm": 0.31,
+        "current_wind_mps": 3.1,
+        "max_72h_rain_mm": 0.32,
+        "max_72h_rain_time": "2026-12-08 17:00",
+        "max_72h_wind_mps": 5.4,
         "max_72h_wind_time": "2026-12-10 14:00"
       },
       "score_detail": {
@@ -240,7 +240,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)",
+      "reason_ko": "인천 국제공항 낮음 (특이 위험요소 낮음)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -272,7 +272,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)",
+      "reason_ko": "클락 국제공항 낮음 (특이 위험요소 낮음)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -288,7 +288,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)",
+      "reason_ko": "마닐라 국제공항 낮음 (특이 위험요소 낮음)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -311,6 +311,6 @@
       ]
     }
   ],
-  "data_changed": false,
-  "generated_at_utc": "2026-12-08T08:26:57.759649+00:00"
+  "data_changed": true,
+  "generated_at_utc": "2026-12-08T08:32:44.043865+00:00"
 }
