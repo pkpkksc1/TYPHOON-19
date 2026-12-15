@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-15T04:56:54.808263+00:00",
+  "generated_at_utc": "2026-12-15T06:59:57.824349+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-15T04:56:54.679355+00:00",
-    "risk": "2026-12-15T04:56:54.732110+00:00"
+    "weather": "2026-12-15T06:59:57.719724+00:00",
+    "risk": "2026-12-15T06:59:57.765428+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-15T04:56:54.679355+00:00",
-    "impact_updated_at_utc": "2026-12-15T04:56:52.288265+00:00",
-    "risk_updated_at_utc": "2026-12-15T04:56:54.732110+00:00",
+    "weather_updated_at_utc": "2026-12-15T06:59:57.719724+00:00",
+    "impact_updated_at_utc": "2026-12-15T06:59:55.398560+00:00",
+    "risk_updated_at_utc": "2026-12-15T06:59:57.765428+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,9 +57,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 12:45",
-        "rain_mm": 0.1,
-        "wind_mps": 3.8
+        "last_updated": "2026-12-15 14:45",
+        "rain_mm": 0.23,
+        "wind_mps": 3.9
       },
       "forecast_72h": {
         "max_rain_mm": 0.99,
@@ -70,7 +70,7 @@
     },
     "PVG": {
       "name_ko": "푸동 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -84,15 +84,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 12:45",
-        "rain_mm": 0.0,
-        "wind_mps": 3.8
+        "last_updated": "2026-12-15 14:45",
+        "rain_mm": 0.13,
+        "wind_mps": 3.9
       },
       "forecast_72h": {
         "max_rain_mm": 1.36,
         "max_rain_time": "2026-12-16 11:00",
         "max_wind_mps": 3.9,
-        "max_wind_time": "2026-12-15 14:00"
+        "max_wind_time": "2026-12-15 14:45"
       }
     },
     "ICN": {
@@ -111,9 +111,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 13:45",
+        "last_updated": "2026-12-15 15:45",
         "rain_mm": 0.0,
-        "wind_mps": 3.9
+        "wind_mps": 3.7
       },
       "forecast_72h": {
         "max_rain_mm": 1.2,
@@ -138,9 +138,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 12:45",
+        "last_updated": "2026-12-15 14:45",
         "rain_mm": 0.01,
-        "wind_mps": 4.2
+        "wind_mps": 5.1
       },
       "forecast_72h": {
         "max_rain_mm": 0.63,
@@ -165,9 +165,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 11:45",
-        "rain_mm": 0.1,
-        "wind_mps": 1.8
+        "last_updated": "2026-12-15 13:45",
+        "rain_mm": 0.21,
+        "wind_mps": 1.9
       },
       "forecast_72h": {
         "max_rain_mm": 1.69,
@@ -178,7 +178,7 @@
     },
     "CRK": {
       "name_ko": "클락 국제공항",
-      "score": 3,
+      "score": 0,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -192,9 +192,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-15 12:45",
-        "rain_mm": 0.01,
-        "wind_mps": 3.7
+        "last_updated": "2026-12-15 14:45",
+        "rain_mm": 0.0,
+        "wind_mps": 4.5
       },
       "forecast_72h": {
         "max_rain_mm": 0.22,
@@ -248,12 +248,12 @@
     {
       "code": "ICN_PVG",
       "name_ko": "한국 → PVG",
-      "score": 0,
+      "score": 3,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "인천 국제공항 낮음 (특이 위험요소 낮음)"
+      "reason_ko": "푸동 국제공항 낮음 (특이 위험요소 낮음)"
     }
   ],
   "attribution": [
