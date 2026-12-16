@@ -18,12 +18,12 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-17 06:45"
+        "localtime": "2026-12-17 07:17"
       },
       "current": {
-        "last_updated": "2026-12-17 06:30",
+        "last_updated": "2026-12-17 07:15",
         "rain_mm": 0.0,
-        "wind_mps": 2.7,
+        "wind_mps": 2.3,
         "wind_dir": "NW",
         "condition": "Smoky haze"
       },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-17 06:45"
+        "localtime": "2026-12-17 07:17"
       },
       "current": {
-        "last_updated": "2026-12-17 06:30",
+        "last_updated": "2026-12-17 07:15",
         "rain_mm": 0.0,
-        "wind_mps": 2.6,
+        "wind_mps": 2.4,
         "wind_dir": "WNW",
         "condition": "Smoky haze"
       },
@@ -1220,14 +1220,14 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-17 07:45"
+        "localtime": "2026-12-17 08:17"
       },
       "current": {
-        "last_updated": "2026-12-17 07:30",
-        "rain_mm": 0.19,
-        "wind_mps": 5.5,
+        "last_updated": "2026-12-17 08:00",
+        "rain_mm": 0.12,
+        "wind_mps": 6.0,
         "wind_dir": "WNW",
-        "condition": "Light sleet"
+        "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
@@ -1816,19 +1816,19 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "Airport Village",
-        "region": "Rizal",
+        "name": "Moonwalk Ii",
+        "region": "Misamis Oriental",
         "country": "Philippines",
-        "lat": 14.508,
-        "lon": 121.007,
-        "localtime": "2026-12-17 06:45"
+        "lat": 14.5,
+        "lon": 121.019,
+        "localtime": "2026-12-17 07:17"
       },
       "current": {
-        "last_updated": "2026-12-17 06:30",
+        "last_updated": "2026-12-17 07:00",
         "rain_mm": 0.0,
-        "wind_mps": 2.2,
+        "wind_mps": 2.0,
         "wind_dir": "E",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -2417,17 +2417,17 @@
         "lon": 105.807
       },
       "resolved_location": {
-        "name": "Ninh Bac",
+        "name": "Noi Bai",
         "region": "",
         "country": "Vietnam",
-        "lat": 21.233,
-        "lon": 105.8,
-        "localtime": "2026-12-17 05:45"
+        "lat": 21.217,
+        "lon": 105.817,
+        "localtime": "2026-12-17 06:17"
       },
       "current": {
-        "last_updated": "2026-12-17 05:30",
-        "rain_mm": 0.11,
-        "wind_mps": 2.5,
+        "last_updated": "2026-12-17 06:00",
+        "rain_mm": 0.07,
+        "wind_mps": 2.6,
         "wind_dir": "NNE",
         "condition": "Patchy rain nearby"
       },
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-17 06:45"
+        "localtime": "2026-12-17 07:17"
       },
       "current": {
-        "last_updated": "2026-12-17 06:30",
+        "last_updated": "2026-12-17 07:00",
         "rain_mm": 0.0,
         "wind_mps": 1.5,
         "wind_dir": "N",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -3624,14 +3624,14 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-17 06:45"
+        "localtime": "2026-12-17 07:17"
       },
       "current": {
-        "last_updated": "2026-12-17 06:30",
-        "rain_mm": 2.86,
+        "last_updated": "2026-12-17 07:00",
+        "rain_mm": 1.48,
         "wind_mps": 1.5,
         "wind_dir": "N",
-        "condition": "Moderate or heavy rain shower"
+        "condition": "Light rain shower"
       },
       "hourly_forecast": [
         {
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-16T22:45:15.708199+00:00"
+  "generated_at_utc": "2026-12-16T23:17:51.637905+00:00"
 }
