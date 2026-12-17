@@ -18,7 +18,7 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-17 11:23"
+        "localtime": "2026-12-17 11:29"
       },
       "current": {
         "last_updated": "2026-12-17 11:15",
@@ -619,7 +619,7 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-17 11:23"
+        "localtime": "2026-12-17 11:29"
       },
       "current": {
         "last_updated": "2026-12-17 11:15",
@@ -1215,12 +1215,12 @@
         "lon": 126.4407
       },
       "resolved_location": {
-        "name": "Sammok",
+        "name": "Namni",
         "region": "",
         "country": "South Korea",
-        "lat": 37.483,
-        "lon": 126.466,
-        "localtime": "2026-12-17 12:23"
+        "lat": 37.45,
+        "lon": 126.417,
+        "localtime": "2026-12-17 12:29"
       },
       "current": {
         "last_updated": "2026-12-17 12:15",
@@ -1821,7 +1821,7 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-17 11:23"
+        "localtime": "2026-12-17 11:29"
       },
       "current": {
         "last_updated": "2026-12-17 11:15",
@@ -2422,7 +2422,7 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-17 10:23"
+        "localtime": "2026-12-17 10:29"
       },
       "current": {
         "last_updated": "2026-12-17 10:15",
@@ -3023,7 +3023,7 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-17 11:23"
+        "localtime": "2026-12-17 11:29"
       },
       "current": {
         "last_updated": "2026-12-17 11:15",
@@ -3624,7 +3624,7 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-17 11:23"
+        "localtime": "2026-12-17 11:29"
       },
       "current": {
         "last_updated": "2026-12-17 11:15",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-17T03:23:05.561305+00:00"
+  "generated_at_utc": "2026-12-17T03:29:55.385914+00:00"
 }
