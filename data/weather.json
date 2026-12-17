@@ -18,10 +18,10 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-18 05:07"
+        "localtime": "2026-12-18 05:28"
       },
       "current": {
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.22,
         "wind_mps": 1.8,
         "wind_dir": "NE",
@@ -619,10 +619,10 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-18 05:07"
+        "localtime": "2026-12-18 05:28"
       },
       "current": {
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.15,
         "wind_mps": 2.2,
         "wind_dir": "NNE",
@@ -1220,10 +1220,10 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-18 06:07"
+        "localtime": "2026-12-18 06:28"
       },
       "current": {
-        "last_updated": "2026-12-18 06:00",
+        "last_updated": "2026-12-18 06:15",
         "rain_mm": 0.0,
         "wind_mps": 4.9,
         "wind_dir": "NNW",
@@ -1816,15 +1816,15 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "Moonwalk Ii",
-        "region": "Misamis Oriental",
+        "name": "Airport Village",
+        "region": "Rizal",
         "country": "Philippines",
-        "lat": 14.5,
-        "lon": 121.019,
-        "localtime": "2026-12-18 05:07"
+        "lat": 14.508,
+        "lon": 121.007,
+        "localtime": "2026-12-18 05:28"
       },
       "current": {
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.0,
         "wind_mps": 2.2,
         "wind_dir": "E",
@@ -2422,10 +2422,10 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-18 04:07"
+        "localtime": "2026-12-18 04:28"
       },
       "current": {
-        "last_updated": "2026-12-18 04:00",
+        "last_updated": "2026-12-18 04:15",
         "rain_mm": 0.02,
         "wind_mps": 1.4,
         "wind_dir": "N",
@@ -3023,10 +3023,10 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-18 05:07"
+        "localtime": "2026-12-18 05:28"
       },
       "current": {
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.0,
         "wind_mps": 1.2,
         "wind_dir": "NNE",
@@ -3624,10 +3624,10 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-18 05:07"
+        "localtime": "2026-12-18 05:28"
       },
       "current": {
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.12,
         "wind_mps": 1.5,
         "wind_dir": "N",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-17T21:07:24.112195+00:00"
+  "generated_at_utc": "2026-12-17T21:28:44.417503+00:00"
 }

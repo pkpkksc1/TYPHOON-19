@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-17T21:07:24.248622+00:00",
+  "generated_at_utc": "2026-12-17T21:28:44.567492+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-17T21:07:24.112195+00:00",
-    "risk": "2026-12-17T21:07:24.166562+00:00"
+    "weather": "2026-12-17T21:28:44.417503+00:00",
+    "risk": "2026-12-17T21:28:44.479713+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-17T21:07:24.112195+00:00",
-    "impact_updated_at_utc": "2026-12-17T21:07:21.783357+00:00",
-    "risk_updated_at_utc": "2026-12-17T21:07:24.166562+00:00",
+    "weather_updated_at_utc": "2026-12-17T21:28:44.417503+00:00",
+    "impact_updated_at_utc": "2026-12-17T21:28:42.027806+00:00",
+    "risk_updated_at_utc": "2026-12-17T21:28:44.479713+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,7 +57,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.22,
         "wind_mps": 1.8
       },
@@ -84,7 +84,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.15,
         "wind_mps": 2.2
       },
@@ -111,7 +111,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 06:00",
+        "last_updated": "2026-12-18 06:15",
         "rain_mm": 0.0,
         "wind_mps": 4.9
       },
@@ -138,7 +138,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.0,
         "wind_mps": 2.2
       },
@@ -165,7 +165,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 04:00",
+        "last_updated": "2026-12-18 04:15",
         "rain_mm": 0.02,
         "wind_mps": 1.4
       },
@@ -192,7 +192,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-18 05:00",
+        "last_updated": "2026-12-18 05:15",
         "rain_mm": 0.0,
         "wind_mps": 1.2
       },
