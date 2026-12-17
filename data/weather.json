@@ -18,10 +18,10 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-17 18:15"
+        "localtime": "2026-12-17 18:27"
       },
       "current": {
-        "last_updated": "2026-12-17 18:00",
+        "last_updated": "2026-12-17 18:15",
         "rain_mm": 0.0,
         "wind_mps": 1.4,
         "wind_dir": "N",
@@ -619,10 +619,10 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-17 18:16"
+        "localtime": "2026-12-17 18:27"
       },
       "current": {
-        "last_updated": "2026-12-17 18:00",
+        "last_updated": "2026-12-17 18:15",
         "rain_mm": 0.0,
         "wind_mps": 1.9,
         "wind_dir": "NNE",
@@ -1220,10 +1220,10 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-17 19:16"
+        "localtime": "2026-12-17 19:27"
       },
       "current": {
-        "last_updated": "2026-12-17 19:00",
+        "last_updated": "2026-12-17 19:15",
         "rain_mm": 0.0,
         "wind_mps": 6.4,
         "wind_dir": "WNW",
@@ -1821,7 +1821,7 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-17 18:16"
+        "localtime": "2026-12-17 18:27"
       },
       "current": {
         "last_updated": "2026-12-17 18:15",
@@ -2422,10 +2422,10 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-17 17:16"
+        "localtime": "2026-12-17 17:27"
       },
       "current": {
-        "last_updated": "2026-12-17 17:00",
+        "last_updated": "2026-12-17 17:15",
         "rain_mm": 0.0,
         "wind_mps": 2.0,
         "wind_dir": "NE",
@@ -3018,15 +3018,15 @@
         "lon": 120.5603
       },
       "resolved_location": {
-        "name": "Culayo",
+        "name": "Camp Stolsenburg",
         "region": "Pampanga",
         "country": "Philippines",
         "lat": 15.183,
-        "lon": 120.567,
-        "localtime": "2026-12-17 18:16"
+        "lon": 120.517,
+        "localtime": "2026-12-17 18:27"
       },
       "current": {
-        "last_updated": "2026-12-17 18:00",
+        "last_updated": "2026-12-17 18:15",
         "rain_mm": 0.0,
         "wind_mps": 3.2,
         "wind_dir": "E",
@@ -3624,10 +3624,10 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-17 18:16"
+        "localtime": "2026-12-17 18:29"
       },
       "current": {
-        "last_updated": "2026-12-17 18:00",
+        "last_updated": "2026-12-17 18:15",
         "rain_mm": 0.05,
         "wind_mps": 1.6,
         "wind_dir": "NE",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-17T10:16:01.873930+00:00"
+  "generated_at_utc": "2026-12-17T10:29:02.769322+00:00"
 }
