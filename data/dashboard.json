@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-18T23:02:47.212558+00:00",
+  "generated_at_utc": "2026-12-18T23:35:03.729981+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-18T23:02:47.085054+00:00",
-    "risk": "2026-12-18T23:02:47.137864+00:00"
+    "weather": "2026-12-18T23:35:03.592555+00:00",
+    "risk": "2026-12-18T23:35:03.646476+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-18T23:02:47.085054+00:00",
-    "impact_updated_at_utc": "2026-12-18T23:02:44.712987+00:00",
-    "risk_updated_at_utc": "2026-12-18T23:02:47.137864+00:00",
+    "weather_updated_at_utc": "2026-12-18T23:35:03.592555+00:00",
+    "impact_updated_at_utc": "2026-12-18T23:35:00.791767+00:00",
+    "risk_updated_at_utc": "2026-12-18T23:35:03.646476+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,9 +57,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 06:45",
-        "rain_mm": 1.05,
-        "wind_mps": 5.3
+        "last_updated": "2026-12-19 07:15",
+        "rain_mm": 1.27,
+        "wind_mps": 5.2
       },
       "forecast_72h": {
         "max_rain_mm": 2.06,
@@ -70,7 +70,7 @@
     },
     "PVG": {
       "name_ko": "푸동 국제공항",
-      "score": 3,
+      "score": 8,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -84,8 +84,8 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 06:45",
-        "rain_mm": 0.36,
+        "last_updated": "2026-12-19 07:30",
+        "rain_mm": 0.63,
         "wind_mps": 4.7
       },
       "forecast_72h": {
@@ -111,7 +111,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 08:00",
+        "last_updated": "2026-12-19 08:15",
         "rain_mm": 0.0,
         "wind_mps": 3.9
       },
@@ -138,9 +138,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 06:45",
+        "last_updated": "2026-12-19 07:15",
         "rain_mm": 0.0,
-        "wind_mps": 2.4
+        "wind_mps": 2.3
       },
       "forecast_72h": {
         "max_rain_mm": 1.17,
@@ -165,7 +165,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 06:00",
+        "last_updated": "2026-12-19 06:30",
         "rain_mm": 0.1,
         "wind_mps": 3.4
       },
@@ -192,7 +192,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 07:00",
+        "last_updated": "2026-12-19 07:30",
         "rain_mm": 0.0,
         "wind_mps": 1.5
       },
@@ -248,7 +248,7 @@
     {
       "code": "ICN_PVG",
       "name_ko": "한국 → PVG",
-      "score": 3,
+      "score": 8,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
