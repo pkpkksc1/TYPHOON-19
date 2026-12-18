@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-18T19:14:03.966915+00:00",
+  "generated_at_utc": "2026-12-18T19:41:22.785114+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-18T19:14:03.819809+00:00",
-    "risk": "2026-12-18T19:14:03.882337+00:00"
+    "weather": "2026-12-18T19:41:22.675941+00:00",
+    "risk": "2026-12-18T19:41:22.722405+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-18T19:14:03.819809+00:00",
-    "impact_updated_at_utc": "2026-12-18T19:14:01.336085+00:00",
-    "risk_updated_at_utc": "2026-12-18T19:14:03.882337+00:00",
+    "weather_updated_at_utc": "2026-12-18T19:41:22.675941+00:00",
+    "impact_updated_at_utc": "2026-12-18T19:41:20.058550+00:00",
+    "risk_updated_at_utc": "2026-12-18T19:41:22.722405+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,15 +57,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:00",
-        "rain_mm": 0.16,
-        "wind_mps": 4.7
+        "last_updated": "2026-12-19 03:30",
+        "rain_mm": 0.21,
+        "wind_mps": 4.5
       },
       "forecast_72h": {
-        "max_rain_mm": 1.41,
-        "max_rain_time": "2026-12-19 07:00",
-        "max_wind_mps": 5.6,
-        "max_wind_time": "2026-12-19 12:00"
+        "max_rain_mm": 2.06,
+        "max_rain_time": "2026-12-19 09:00",
+        "max_wind_mps": 5.8,
+        "max_wind_time": "2026-12-19 11:00"
       }
     },
     "PVG": {
@@ -84,14 +84,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:00",
+        "last_updated": "2026-12-19 03:30",
         "rain_mm": 0.12,
         "wind_mps": 4.3
       },
       "forecast_72h": {
-        "max_rain_mm": 0.74,
-        "max_rain_time": "2026-12-19 13:00",
-        "max_wind_mps": 5.3,
+        "max_rain_mm": 1.09,
+        "max_rain_time": "2026-12-19 10:00",
+        "max_wind_mps": 5.5,
         "max_wind_time": "2026-12-19 11:00"
       }
     },
@@ -111,15 +111,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 04:00",
+        "last_updated": "2026-12-19 04:30",
         "rain_mm": 0.0,
         "wind_mps": 4.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.01,
-        "max_rain_time": "2026-12-19 00:00",
-        "max_wind_mps": 5.9,
-        "max_wind_time": "2026-12-19 19:00"
+        "max_rain_mm": 0.05,
+        "max_rain_time": "2026-12-21 15:00",
+        "max_wind_mps": 5.8,
+        "max_wind_time": "2026-12-19 15:00"
       }
     },
     "MNL": {
@@ -138,15 +138,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:00",
+        "last_updated": "2026-12-19 03:30",
         "rain_mm": 0.0,
-        "wind_mps": 2.8
+        "wind_mps": 2.4
       },
       "forecast_72h": {
-        "max_rain_mm": 0.3,
-        "max_rain_time": "2026-12-21 14:00",
-        "max_wind_mps": 4.4,
-        "max_wind_time": "2026-12-20 15:00"
+        "max_rain_mm": 1.17,
+        "max_rain_time": "2026-12-21 20:00",
+        "max_wind_mps": 5.5,
+        "max_wind_time": "2026-12-21 14:00"
       }
     },
     "HAN": {
@@ -165,7 +165,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 02:00",
+        "last_updated": "2026-12-19 02:30",
         "rain_mm": 0.15,
         "wind_mps": 2.7
       },
@@ -192,14 +192,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:00",
+        "last_updated": "2026-12-19 03:30",
         "rain_mm": 0.0,
         "wind_mps": 1.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.46,
+        "max_rain_mm": 0.19,
         "max_rain_time": "2026-12-20 17:00",
-        "max_wind_mps": 4.5,
+        "max_wind_mps": 4.8,
         "max_wind_time": "2026-12-19 14:00"
       }
     }
