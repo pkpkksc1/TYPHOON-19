@@ -6,8 +6,8 @@
   "note_ko": "내부 물류 판단용 위험도입니다. 태풍 최접근 거리 + WeatherAPI 현재 강수/현재 풍속을 사용합니다. 72시간 최대 강수/풍속은 전망 표시용이며 위험점수에는 사용하지 않습니다. 공항 공식 결항/지연 기준이 아닙니다.",
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
-    "impact": "2026-12-19T13:18:50.162592+00:00",
-    "weather": "2026-12-19T11:19:14.736808+00:00"
+    "impact": "2026-12-19T14:37:33.212878+00:00",
+    "weather": "2026-12-19T14:37:35.846887+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -45,9 +45,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 19:15",
-        "current_rain_mm": 0.38,
-        "current_wind_mps": 5.0,
+        "current_last_updated": "2026-12-19 22:30",
+        "current_rain_mm": 0.34,
+        "current_wind_mps": 4.5,
         "max_72h_rain_mm": 2.03,
         "max_72h_rain_time": "2026-12-19 10:00",
         "max_72h_wind_mps": 5.7,
@@ -79,9 +79,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 19:15",
-        "current_rain_mm": 0.47,
-        "current_wind_mps": 5.3,
+        "current_last_updated": "2026-12-19 22:30",
+        "current_rain_mm": 0.42,
+        "current_wind_mps": 4.8,
         "max_72h_rain_mm": 1.78,
         "max_72h_rain_time": "2026-12-19 13:00",
         "max_72h_wind_mps": 5.5,
@@ -113,9 +113,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 20:15",
+        "current_last_updated": "2026-12-19 23:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 5.5,
+        "current_wind_mps": 4.9,
         "max_72h_rain_mm": 0.03,
         "max_72h_rain_time": "2026-12-21 17:00",
         "max_72h_wind_mps": 5.7,
@@ -147,9 +147,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 19:00",
+        "current_last_updated": "2026-12-19 22:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 4.0,
+        "current_wind_mps": 3.9,
         "max_72h_rain_mm": 0.37,
         "max_72h_rain_time": "2026-12-21 14:00",
         "max_72h_wind_mps": 4.9,
@@ -181,9 +181,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 18:00",
-        "current_rain_mm": 0.15,
-        "current_wind_mps": 6.0,
+        "current_last_updated": "2026-12-19 21:30",
+        "current_rain_mm": 0.18,
+        "current_wind_mps": 5.3,
         "max_72h_rain_mm": 0.3,
         "max_72h_rain_time": "2026-12-20 01:00",
         "max_72h_wind_mps": 6.2,
@@ -215,9 +215,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-19 19:15",
+        "current_last_updated": "2026-12-19 22:30",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 1.5,
+        "current_wind_mps": 1.0,
         "max_72h_rain_mm": 0.15,
         "max_72h_rain_time": "2026-12-21 14:00",
         "max_72h_wind_mps": 5.0,
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-19T14:27:56.140226+00:00"
+  "generated_at_utc": "2026-12-19T14:37:35.907901+00:00"
 }
