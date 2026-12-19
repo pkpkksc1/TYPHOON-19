@@ -18,14 +18,14 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-20 03:55"
+        "localtime": "2026-12-20 06:30"
       },
       "current": {
-        "last_updated": "2026-12-20 03:45",
-        "rain_mm": 0.22,
-        "wind_mps": 4.9,
-        "wind_dir": "NNW",
-        "condition": "Moderate snow"
+        "last_updated": "2026-12-20 06:15",
+        "rain_mm": 0.01,
+        "wind_mps": 4.7,
+        "wind_dir": "NW",
+        "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
@@ -619,14 +619,14 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-20 03:55"
+        "localtime": "2026-12-20 06:30"
       },
       "current": {
-        "last_updated": "2026-12-20 03:45",
-        "rain_mm": 0.3,
-        "wind_mps": 4.2,
+        "last_updated": "2026-12-20 06:15",
+        "rain_mm": 0.09,
+        "wind_mps": 4.3,
         "wind_dir": "NW",
-        "condition": "Light sleet"
+        "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
@@ -1215,17 +1215,17 @@
         "lon": 126.4407
       },
       "resolved_location": {
-        "name": "Namni",
+        "name": "Sammok",
         "region": "",
         "country": "South Korea",
-        "lat": 37.45,
-        "lon": 126.417,
-        "localtime": "2026-12-20 04:55"
+        "lat": 37.483,
+        "lon": 126.466,
+        "localtime": "2026-12-20 07:30"
       },
       "current": {
-        "last_updated": "2026-12-20 04:45",
+        "last_updated": "2026-12-20 07:15",
         "rain_mm": 0.0,
-        "wind_mps": 3.6,
+        "wind_mps": 3.0,
         "wind_dir": "N",
         "condition": "Overcast"
       },
@@ -1821,12 +1821,12 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-20 03:55"
+        "localtime": "2026-12-20 06:30"
       },
       "current": {
-        "last_updated": "2026-12-20 03:45",
+        "last_updated": "2026-12-20 06:15",
         "rain_mm": 0.0,
-        "wind_mps": 1.8,
+        "wind_mps": 1.4,
         "wind_dir": "ENE",
         "condition": "Clear"
       },
@@ -2422,10 +2422,10 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-20 02:55"
+        "localtime": "2026-12-20 05:30"
       },
       "current": {
-        "last_updated": "2026-12-20 02:45",
+        "last_updated": "2026-12-20 05:15",
         "rain_mm": 0.0,
         "wind_mps": 5.1,
         "wind_dir": "NNE",
@@ -3023,12 +3023,12 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-20 03:55"
+        "localtime": "2026-12-20 06:30"
       },
       "current": {
-        "last_updated": "2026-12-20 03:45",
+        "last_updated": "2026-12-20 06:15",
         "rain_mm": 0.0,
-        "wind_mps": 1.0,
+        "wind_mps": 1.3,
         "wind_dir": "N",
         "condition": "Clear"
       },
@@ -3624,10 +3624,10 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-20 03:55"
+        "localtime": "2026-12-20 06:30"
       },
       "current": {
-        "last_updated": "2026-12-20 03:45",
+        "last_updated": "2026-12-20 06:15",
         "rain_mm": 0.0,
         "wind_mps": 3.4,
         "wind_dir": "N",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-19T19:55:05.210299+00:00"
+  "generated_at_utc": "2026-12-19T22:30:34.360772+00:00"
 }
