@@ -312,5 +312,9 @@
       ]
     }
   ],
-  "generated_at_utc": "2026-12-20T14:53:18.385069+00:00"
+  "generated_at_utc": "2026-12-20T19:15:28.217384+00:00",
+  "cma_crosscheck": {
+    "status": "NO_MATCH",
+    "message_ko": "CMA에서 동일 태풍을 찾지 못함"
+  }
 }
