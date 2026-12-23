@@ -13,19 +13,19 @@
         "lon": 120.5853
       },
       "resolved_location": {
-        "name": "Suzhou",
+        "name": "Yangchiatsun",
         "region": "Jiangsu",
         "country": "China",
-        "lat": 31.311,
-        "lon": 120.618,
-        "localtime": "2026-12-23 18:50"
+        "lat": 31.285,
+        "lon": 120.596,
+        "localtime": "2026-12-23 22:09"
       },
       "current": {
-        "last_updated": "2026-12-23 18:30",
-        "rain_mm": 0.15,
-        "wind_mps": 2.4,
+        "last_updated": "2026-12-23 22:00",
+        "rain_mm": 0.0,
+        "wind_mps": 2.2,
         "wind_dir": "NW",
-        "condition": "Light drizzle"
+        "condition": "Smoky haze"
       },
       "hourly_forecast": [
         {
@@ -79,7 +79,7 @@
         {
           "time": "2026-12-23 06:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 30,
+          "chance_of_rain_pct": 29,
           "wind_mps": 1.2,
           "wind_dir": "NW",
           "condition": "Smoky haze"
@@ -89,7 +89,7 @@
           "rain_mm": 0.0,
           "chance_of_rain_pct": 29,
           "wind_mps": 1.1,
-          "wind_dir": "NNW",
+          "wind_dir": "NW",
           "condition": "Smoky haze"
         },
         {
@@ -128,7 +128,7 @@
           "time": "2026-12-23 12:00",
           "rain_mm": 0.08,
           "chance_of_rain_pct": 34,
-          "wind_mps": 3.1,
+          "wind_mps": 3.2,
           "wind_dir": "NW",
           "condition": "Patchy rain nearby"
         },
@@ -136,21 +136,21 @@
           "time": "2026-12-23 13:00",
           "rain_mm": 0.07,
           "chance_of_rain_pct": 33,
-          "wind_mps": 3.1,
+          "wind_mps": 3.0,
           "wind_dir": "NW",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-23 14:00",
           "rain_mm": 0.06,
-          "chance_of_rain_pct": 31,
+          "chance_of_rain_pct": 32,
           "wind_mps": 3.1,
           "wind_dir": "NW",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-23 15:00",
-          "rain_mm": 0.11,
+          "rain_mm": 0.12,
           "chance_of_rain_pct": 35,
           "wind_mps": 3.0,
           "wind_dir": "NW",
@@ -247,7 +247,7 @@
         {
           "time": "2026-12-24 03:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 24,
+          "chance_of_rain_pct": 25,
           "wind_mps": 2.0,
           "wind_dir": "NNW",
           "condition": "Smoky haze"
@@ -279,7 +279,7 @@
         {
           "time": "2026-12-24 07:00",
           "rain_mm": 0.01,
-          "chance_of_rain_pct": 28,
+          "chance_of_rain_pct": 27,
           "wind_mps": 1.8,
           "wind_dir": "NNW",
           "condition": "Patchy rain nearby"
@@ -295,7 +295,7 @@
         {
           "time": "2026-12-24 09:00",
           "rain_mm": 0.05,
-          "chance_of_rain_pct": 31,
+          "chance_of_rain_pct": 32,
           "wind_mps": 1.7,
           "wind_dir": "NW",
           "condition": "Patchy rain nearby"
@@ -334,8 +334,8 @@
         },
         {
           "time": "2026-12-24 14:00",
-          "rain_mm": 0.47,
-          "chance_of_rain_pct": 66,
+          "rain_mm": 0.48,
+          "chance_of_rain_pct": 67,
           "wind_mps": 3.1,
           "wind_dir": "NW",
           "condition": "Light drizzle"
@@ -350,7 +350,7 @@
         },
         {
           "time": "2026-12-24 16:00",
-          "rain_mm": 0.25,
+          "rain_mm": 0.26,
           "chance_of_rain_pct": 56,
           "wind_mps": 3.4,
           "wind_dir": "NW",
@@ -358,8 +358,8 @@
         },
         {
           "time": "2026-12-24 17:00",
-          "rain_mm": 0.28,
-          "chance_of_rain_pct": 58,
+          "rain_mm": 0.29,
+          "chance_of_rain_pct": 59,
           "wind_mps": 3.4,
           "wind_dir": "NW",
           "condition": "Light drizzle"
@@ -384,7 +384,7 @@
           "time": "2026-12-24 20:00",
           "rain_mm": 0.27,
           "chance_of_rain_pct": 58,
-          "wind_mps": 4.3,
+          "wind_mps": 4.4,
           "wind_dir": "WNW",
           "condition": "Light drizzle"
         },
@@ -414,7 +414,7 @@
         },
         {
           "time": "2026-12-25 00:00",
-          "rain_mm": 0.15,
+          "rain_mm": 0.14,
           "chance_of_rain_pct": 43,
           "wind_mps": 4.8,
           "wind_dir": "NW",
@@ -422,8 +422,8 @@
         },
         {
           "time": "2026-12-25 01:00",
-          "rain_mm": 0.12,
-          "chance_of_rain_pct": 41,
+          "rain_mm": 0.11,
+          "chance_of_rain_pct": 40,
           "wind_mps": 4.7,
           "wind_dir": "NW",
           "condition": "Patchy rain nearby"
@@ -488,7 +488,7 @@
           "time": "2026-12-25 09:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 7,
-          "wind_mps": 5.1,
+          "wind_mps": 5.0,
           "wind_dir": "NW",
           "condition": "Smoky haze"
         },
@@ -519,7 +519,7 @@
         {
           "time": "2026-12-25 13:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
+          "chance_of_rain_pct": 2,
           "wind_mps": 6.4,
           "wind_dir": "NW",
           "condition": "Smoky haze"
@@ -575,7 +575,7 @@
         {
           "time": "2026-12-25 20:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 3,
+          "chance_of_rain_pct": 2,
           "wind_mps": 5.3,
           "wind_dir": "NNW",
           "condition": "Smoky haze"
@@ -619,14 +619,14 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-23 18:50"
+        "localtime": "2026-12-23 22:09"
       },
       "current": {
-        "last_updated": "2026-12-23 18:45",
-        "rain_mm": 0.15,
-        "wind_mps": 3.0,
-        "wind_dir": "NNW",
-        "condition": "Patchy rain nearby"
+        "last_updated": "2026-12-23 22:00",
+        "rain_mm": 0.0,
+        "wind_mps": 2.4,
+        "wind_dir": "NW",
+        "condition": "Mist"
       },
       "hourly_forecast": [
         {
@@ -1220,13 +1220,13 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-23 19:50"
+        "localtime": "2026-12-23 23:09"
       },
       "current": {
-        "last_updated": "2026-12-23 19:45",
-        "rain_mm": 0.06,
-        "wind_mps": 2.4,
-        "wind_dir": "SW",
+        "last_updated": "2026-12-23 23:00",
+        "rain_mm": 0.02,
+        "wind_mps": 3.0,
+        "wind_dir": "NW",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -1821,14 +1821,14 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-23 18:50"
+        "localtime": "2026-12-23 22:09"
       },
       "current": {
-        "last_updated": "2026-12-23 18:45",
+        "last_updated": "2026-12-23 22:00",
         "rain_mm": 0.0,
-        "wind_mps": 4.9,
+        "wind_mps": 3.4,
         "wind_dir": "E",
-        "condition": "Overcast"
+        "condition": "Partly Cloudy"
       },
       "hourly_forecast": [
         {
@@ -2422,12 +2422,12 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-23 17:50"
+        "localtime": "2026-12-23 21:09"
       },
       "current": {
-        "last_updated": "2026-12-23 17:45",
-        "rain_mm": 0.01,
-        "wind_mps": 2.4,
+        "last_updated": "2026-12-23 21:00",
+        "rain_mm": 0.03,
+        "wind_mps": 2.1,
         "wind_dir": "NNE",
         "condition": "Patchy rain nearby"
       },
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-23 18:50"
+        "localtime": "2026-12-23 22:09"
       },
       "current": {
-        "last_updated": "2026-12-23 18:45",
+        "last_updated": "2026-12-23 22:00",
         "rain_mm": 0.0,
-        "wind_mps": 3.8,
-        "wind_dir": "E",
-        "condition": "Cloudy"
+        "wind_mps": 1.0,
+        "wind_dir": "NNE",
+        "condition": "Overcast"
       },
       "hourly_forecast": [
         {
@@ -3213,7 +3213,7 @@
           "time": "2026-12-23 22:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 24,
-          "wind_mps": 0.9,
+          "wind_mps": 1.0,
           "wind_dir": "NNE",
           "condition": "Overcast"
         },
@@ -3624,14 +3624,14 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-23 18:50"
+        "localtime": "2026-12-23 22:09"
       },
       "current": {
-        "last_updated": "2026-12-23 18:30",
-        "rain_mm": 0.11,
-        "wind_mps": 1.8,
+        "last_updated": "2026-12-23 22:00",
+        "rain_mm": 0.0,
+        "wind_mps": 1.1,
         "wind_dir": "N",
-        "condition": "Patchy rain nearby"
+        "condition": "Overcast"
       },
       "hourly_forecast": [
         {
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-23T10:50:17.352146+00:00"
+  "generated_at_utc": "2026-12-23T14:09:48.780139+00:00"
 }
