@@ -18,13 +18,13 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-25 10:25"
+        "localtime": "2026-12-25 14:53"
       },
       "current": {
-        "last_updated": "2026-12-25 10:15",
+        "last_updated": "2026-12-25 14:45",
         "rain_mm": 0.0,
-        "wind_mps": 6.1,
-        "wind_dir": "NW",
+        "wind_mps": 7.0,
+        "wind_dir": "NNW",
         "condition": "Smoky haze"
       },
       "hourly_forecast": [
@@ -619,13 +619,13 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-25 10:25"
+        "localtime": "2026-12-25 14:53"
       },
       "current": {
-        "last_updated": "2026-12-25 10:15",
+        "last_updated": "2026-12-25 14:45",
         "rain_mm": 0.0,
-        "wind_mps": 5.4,
-        "wind_dir": "NW",
+        "wind_mps": 6.1,
+        "wind_dir": "NNW",
         "condition": "Smoky haze"
       },
       "hourly_forecast": [
@@ -1220,13 +1220,13 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-25 11:25"
+        "localtime": "2026-12-25 15:53"
       },
       "current": {
-        "last_updated": "2026-12-25 11:15",
+        "last_updated": "2026-12-25 15:45",
         "rain_mm": 0.0,
-        "wind_mps": 6.8,
-        "wind_dir": "WNW",
+        "wind_mps": 9.1,
+        "wind_dir": "NW",
         "condition": "Sunny"
       },
       "hourly_forecast": [
@@ -1816,18 +1816,18 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "Tambo",
-        "region": "Rizal",
+        "name": "Moonwalk Ii",
+        "region": "Misamis Oriental",
         "country": "Philippines",
-        "lat": 14.52,
-        "lon": 120.992,
-        "localtime": "2026-12-25 10:25"
+        "lat": 14.5,
+        "lon": 121.019,
+        "localtime": "2026-12-25 14:53"
       },
       "current": {
-        "last_updated": "2026-12-25 10:15",
-        "rain_mm": 0.07,
-        "wind_mps": 2.3,
-        "wind_dir": "E",
+        "last_updated": "2026-12-25 14:45",
+        "rain_mm": 0.04,
+        "wind_mps": 2.8,
+        "wind_dir": "SE",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -2422,12 +2422,12 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-25 09:25"
+        "localtime": "2026-12-25 13:53"
       },
       "current": {
-        "last_updated": "2026-12-25 09:15",
+        "last_updated": "2026-12-25 13:45",
         "rain_mm": 0.0,
-        "wind_mps": 5.2,
+        "wind_mps": 5.3,
         "wind_dir": "N",
         "condition": "Overcast"
       },
@@ -3023,12 +3023,12 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-25 10:25"
+        "localtime": "2026-12-25 14:53"
       },
       "current": {
-        "last_updated": "2026-12-25 10:15",
-        "rain_mm": 0.08,
-        "wind_mps": 2.3,
+        "last_updated": "2026-12-25 14:45",
+        "rain_mm": 0.07,
+        "wind_mps": 2.7,
         "wind_dir": "ENE",
         "condition": "Patchy rain nearby"
       },
@@ -3624,12 +3624,12 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-25 10:25"
+        "localtime": "2026-12-25 14:55"
       },
       "current": {
-        "last_updated": "2026-12-25 10:15",
+        "last_updated": "2026-12-25 14:45",
         "rain_mm": 0.0,
-        "wind_mps": 4.2,
+        "wind_mps": 3.8,
         "wind_dir": "N",
         "condition": "Overcast"
       },
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-25T02:25:57.998800+00:00"
+  "generated_at_utc": "2026-12-25T06:55:07.352007+00:00"
 }
