@@ -6,8 +6,8 @@
   "note_ko": "내부 물류 판단용 위험도입니다. 태풍 최접근 거리 + WeatherAPI 현재 강수/현재 풍속을 사용합니다. 72시간 최대 강수/풍속은 전망 표시용이며 위험점수에는 사용하지 않습니다. 공항 공식 결항/지연 기준이 아닙니다.",
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
-    "impact": "2026-12-26T02:54:51.325812+00:00",
-    "weather": "2026-12-26T02:54:55.242344+00:00"
+    "impact": "2026-12-26T07:20:16.729549+00:00",
+    "weather": "2026-12-26T06:54:19.012234+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -45,13 +45,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 10:45",
+        "current_last_updated": "2026-12-26 14:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 5.2,
+        "current_wind_mps": 5.4,
         "max_72h_rain_mm": 0.0,
-        "max_72h_rain_time": "2026-12-26 10:45",
+        "max_72h_rain_time": "2026-12-26 14:45",
         "max_72h_wind_mps": 5.4,
-        "max_72h_wind_time": "2026-12-26 14:00"
+        "max_72h_wind_time": "2026-12-26 14:45"
       },
       "score_detail": {
         "distance": 0,
@@ -79,11 +79,11 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 10:45",
+        "current_last_updated": "2026-12-26 14:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 4.5,
+        "current_wind_mps": 4.9,
         "max_72h_rain_mm": 0.0,
-        "max_72h_rain_time": "2026-12-26 10:45",
+        "max_72h_rain_time": "2026-12-26 14:45",
         "max_72h_wind_mps": 5.3,
         "max_72h_wind_time": "2026-12-26 00:00"
       },
@@ -113,9 +113,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 11:45",
+        "current_last_updated": "2026-12-26 15:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 6.5,
+        "current_wind_mps": 6.4,
         "max_72h_rain_mm": 0.62,
         "max_72h_rain_time": "2026-12-27 20:00",
         "max_72h_wind_mps": 7.7,
@@ -130,7 +130,7 @@
     "MNL": {
       "code": "MNL",
       "name_ko": "마닐라 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -147,9 +147,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 10:45",
-        "current_rain_mm": 0.0,
-        "current_wind_mps": 1.6,
+        "current_last_updated": "2026-12-26 14:45",
+        "current_rain_mm": 0.03,
+        "current_wind_mps": 2.3,
         "max_72h_rain_mm": 0.24,
         "max_72h_rain_time": "2026-12-28 10:00",
         "max_72h_wind_mps": 4.7,
@@ -157,7 +157,7 @@
       },
       "score_detail": {
         "distance": 0,
-        "rain": 0,
+        "rain": 3,
         "wind": 0
       }
     },
@@ -181,11 +181,11 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 09:45",
+        "current_last_updated": "2026-12-26 13:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 5.4,
+        "current_wind_mps": 5.1,
         "max_72h_rain_mm": 0.0,
-        "max_72h_rain_time": "2026-12-26 09:45",
+        "max_72h_rain_time": "2026-12-26 13:45",
         "max_72h_wind_mps": 5.7,
         "max_72h_wind_time": "2026-12-26 10:00"
       },
@@ -215,9 +215,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-26 10:45",
-        "current_rain_mm": 0.06,
-        "current_wind_mps": 2.5,
+        "current_last_updated": "2026-12-26 14:45",
+        "current_rain_mm": 0.02,
+        "current_wind_mps": 3.2,
         "max_72h_rain_mm": 0.16,
         "max_72h_rain_time": "2026-12-28 14:00",
         "max_72h_wind_mps": 4.1,
@@ -282,13 +282,13 @@
     {
       "code": "SUZHOU_PVG_MNL",
       "name_ko": "쑤저우 → PVG → 마닐라",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "쑤저우 낮음 (특이 위험요소 낮음)",
+      "reason_ko": "마닐라 국제공항 낮음 (특이 위험요소 낮음)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-26T02:54:55.290847+00:00"
+  "generated_at_utc": "2026-12-26T07:41:02.152056+00:00"
 }
