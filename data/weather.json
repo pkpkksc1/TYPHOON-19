@@ -18,14 +18,14 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-26 06:45"
+        "localtime": "2026-12-26 08:46"
       },
       "current": {
-        "last_updated": "2026-12-26 06:30",
+        "last_updated": "2026-12-26 08:30",
         "rain_mm": 0.0,
         "wind_mps": 4.8,
         "wind_dir": "NNW",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -619,14 +619,14 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-26 06:45"
+        "localtime": "2026-12-26 08:46"
       },
       "current": {
-        "last_updated": "2026-12-26 06:30",
+        "last_updated": "2026-12-26 08:30",
         "rain_mm": 0.0,
-        "wind_mps": 4.3,
+        "wind_mps": 4.2,
         "wind_dir": "NW",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -1220,14 +1220,14 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-26 07:45"
+        "localtime": "2026-12-26 09:46"
       },
       "current": {
-        "last_updated": "2026-12-26 07:30",
+        "last_updated": "2026-12-26 09:30",
         "rain_mm": 0.0,
-        "wind_mps": 6.6,
+        "wind_mps": 6.3,
         "wind_dir": "NW",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -1821,12 +1821,12 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-26 06:45"
+        "localtime": "2026-12-26 08:46"
       },
       "current": {
-        "last_updated": "2026-12-26 06:30",
+        "last_updated": "2026-12-26 08:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.6,
+        "wind_mps": 1.4,
         "wind_dir": "E",
         "condition": "Partly Cloudy"
       },
@@ -2417,15 +2417,15 @@
         "lon": 105.807
       },
       "resolved_location": {
-        "name": "Noi Bai",
+        "name": "Thuy Ha",
         "region": "",
         "country": "Vietnam",
-        "lat": 21.217,
-        "lon": 105.817,
-        "localtime": "2026-12-26 05:45"
+        "lat": 21.183,
+        "lon": 105.8,
+        "localtime": "2026-12-26 07:46"
       },
       "current": {
-        "last_updated": "2026-12-26 05:30",
+        "last_updated": "2026-12-26 07:30",
         "rain_mm": 0.0,
         "wind_mps": 4.8,
         "wind_dir": "NNE",
@@ -3023,13 +3023,13 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-26 06:45"
+        "localtime": "2026-12-26 08:47"
       },
       "current": {
-        "last_updated": "2026-12-26 06:30",
+        "last_updated": "2026-12-26 08:45",
         "rain_mm": 0.01,
-        "wind_mps": 1.0,
-        "wind_dir": "N",
+        "wind_mps": 1.2,
+        "wind_dir": "NE",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -3624,14 +3624,14 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-26 06:45"
+        "localtime": "2026-12-26 08:47"
       },
       "current": {
-        "last_updated": "2026-12-26 06:30",
+        "last_updated": "2026-12-26 08:30",
         "rain_mm": 0.0,
-        "wind_mps": 2.3,
+        "wind_mps": 2.5,
         "wind_dir": "N",
-        "condition": "Clear"
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-25T22:45:05.900349+00:00"
+  "generated_at_utc": "2026-12-26T00:47:00.702394+00:00"
 }
