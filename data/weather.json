@@ -18,12 +18,12 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-27 00:15"
+        "localtime": "2026-12-27 02:58"
       },
       "current": {
-        "last_updated": "2026-12-27 00:00",
+        "last_updated": "2026-12-27 02:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.6,
+        "wind_mps": 2.5,
         "wind_dir": "NW",
         "condition": "Clear"
       },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-27 00:15"
+        "localtime": "2026-12-27 02:58"
       },
       "current": {
-        "last_updated": "2026-12-27 00:00",
+        "last_updated": "2026-12-27 02:45",
         "rain_mm": 0.0,
-        "wind_mps": 3.2,
+        "wind_mps": 3.0,
         "wind_dir": "WNW",
         "condition": "Clear"
       },
@@ -1220,10 +1220,10 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-27 01:15"
+        "localtime": "2026-12-27 03:58"
       },
       "current": {
-        "last_updated": "2026-12-27 01:00",
+        "last_updated": "2026-12-27 03:45",
         "rain_mm": 0.0,
         "wind_mps": 3.5,
         "wind_dir": "NNW",
@@ -1816,16 +1816,16 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "Ebaiu",
-        "region": "Rizal",
+        "name": "Moonwalk Ii",
+        "region": "Misamis Oriental",
         "country": "Philippines",
-        "lat": 14.507,
-        "lon": 120.995,
-        "localtime": "2026-12-27 00:15"
+        "lat": 14.5,
+        "lon": 121.019,
+        "localtime": "2026-12-27 02:58"
       },
       "current": {
-        "last_updated": "2026-12-27 00:00",
-        "rain_mm": 0.03,
+        "last_updated": "2026-12-27 02:45",
+        "rain_mm": 0.04,
         "wind_mps": 2.4,
         "wind_dir": "ENE",
         "condition": "Patchy rain nearby"
@@ -2422,208 +2422,16 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-26 23:15"
+        "localtime": "2026-12-27 01:58"
       },
       "current": {
-        "last_updated": "2026-12-26 23:00",
+        "last_updated": "2026-12-27 01:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.5,
-        "wind_dir": "NE",
+        "wind_mps": 2.6,
+        "wind_dir": "NNE",
         "condition": "Clear"
       },
       "hourly_forecast": [
-        {
-          "time": "2026-12-26 00:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 7,
-          "wind_mps": 3.9,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 01:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 7,
-          "wind_mps": 4.0,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 02:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 6,
-          "wind_mps": 4.2,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 03:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 6,
-          "wind_mps": 4.5,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 04:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 8,
-          "wind_mps": 5.2,
-          "wind_dir": "NNE",
-          "condition": "Cloudy"
-        },
-        {
-          "time": "2026-12-26 05:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 9,
-          "wind_mps": 5.2,
-          "wind_dir": "NNE",
-          "condition": "Cloudy"
-        },
-        {
-          "time": "2026-12-26 06:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 9,
-          "wind_mps": 5.2,
-          "wind_dir": "NNE",
-          "condition": "Overcast"
-        },
-        {
-          "time": "2026-12-26 07:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 10,
-          "wind_mps": 5.1,
-          "wind_dir": "NNE",
-          "condition": "Overcast"
-        },
-        {
-          "time": "2026-12-26 08:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 8,
-          "wind_mps": 5.2,
-          "wind_dir": "NNE",
-          "condition": "Cloudy"
-        },
-        {
-          "time": "2026-12-26 09:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 6,
-          "wind_mps": 5.4,
-          "wind_dir": "NNE",
-          "condition": "Cloudy"
-        },
-        {
-          "time": "2026-12-26 10:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 7,
-          "wind_mps": 5.4,
-          "wind_dir": "NNE",
-          "condition": "Cloudy"
-        },
-        {
-          "time": "2026-12-26 11:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 4,
-          "wind_mps": 5.5,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 12:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 2,
-          "wind_mps": 5.5,
-          "wind_dir": "NNE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 13:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 5.2,
-          "wind_dir": "NNE",
-          "condition": "Sunny"
-        },
-        {
-          "time": "2026-12-26 14:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 4.8,
-          "wind_dir": "NNE",
-          "condition": "Sunny"
-        },
-        {
-          "time": "2026-12-26 15:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 4.5,
-          "wind_dir": "NNE",
-          "condition": "Sunny"
-        },
-        {
-          "time": "2026-12-26 16:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 4.5,
-          "wind_dir": "NNE",
-          "condition": "Sunny"
-        },
-        {
-          "time": "2026-12-26 17:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 4.0,
-          "wind_dir": "NE",
-          "condition": "Sunny"
-        },
-        {
-          "time": "2026-12-26 18:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
-          "wind_mps": 3.7,
-          "wind_dir": "NE",
-          "condition": "Clear"
-        },
-        {
-          "time": "2026-12-26 19:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 3,
-          "wind_mps": 3.4,
-          "wind_dir": "NE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 20:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 4,
-          "wind_mps": 3.2,
-          "wind_dir": "NE",
-          "condition": "Partly Cloudy"
-        },
-        {
-          "time": "2026-12-26 21:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 2,
-          "wind_mps": 2.9,
-          "wind_dir": "NE",
-          "condition": "Clear"
-        },
-        {
-          "time": "2026-12-26 22:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 2,
-          "wind_mps": 2.6,
-          "wind_dir": "NE",
-          "condition": "Clear"
-        },
-        {
-          "time": "2026-12-26 23:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 2,
-          "wind_mps": 2.5,
-          "wind_dir": "NE",
-          "condition": "Clear"
-        },
         {
           "time": "2026-12-27 00:00",
           "rain_mm": 0.0,
@@ -3007,6 +2815,198 @@
           "wind_mps": 2.0,
           "wind_dir": "ESE",
           "condition": "Clear"
+        },
+        {
+          "time": "2026-12-29 00:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 11,
+          "wind_mps": 1.7,
+          "wind_dir": "ESE",
+          "condition": "Clear"
+        },
+        {
+          "time": "2026-12-29 01:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 12,
+          "wind_mps": 1.4,
+          "wind_dir": "ESE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 02:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 13,
+          "wind_mps": 1.1,
+          "wind_dir": "E",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 03:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 15,
+          "wind_mps": 0.9,
+          "wind_dir": "ENE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 04:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 16,
+          "wind_mps": 0.9,
+          "wind_dir": "NE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 05:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 17,
+          "wind_mps": 1.2,
+          "wind_dir": "NNE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 06:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 18,
+          "wind_mps": 1.4,
+          "wind_dir": "N",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 07:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 18,
+          "wind_mps": 1.6,
+          "wind_dir": "N",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 08:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 15,
+          "wind_mps": 1.7,
+          "wind_dir": "NNW",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 09:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 12,
+          "wind_mps": 1.8,
+          "wind_dir": "NNW",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 10:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 9,
+          "wind_mps": 1.8,
+          "wind_dir": "NNW",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 11:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 7,
+          "wind_mps": 1.4,
+          "wind_dir": "NNW",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 12:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 8,
+          "wind_mps": 0.7,
+          "wind_dir": "N",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 13:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 6,
+          "wind_mps": 0.2,
+          "wind_dir": "ENE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 14:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 7,
+          "wind_mps": 0.5,
+          "wind_dir": "SE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 15:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 7,
+          "wind_mps": 1.1,
+          "wind_dir": "SE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 16:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 6,
+          "wind_mps": 1.5,
+          "wind_dir": "SSE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 17:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 9,
+          "wind_mps": 1.9,
+          "wind_dir": "SE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 18:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 10,
+          "wind_mps": 2.1,
+          "wind_dir": "ESE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 19:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 11,
+          "wind_mps": 2.2,
+          "wind_dir": "ESE",
+          "condition": "Smog"
+        },
+        {
+          "time": "2026-12-29 20:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 12,
+          "wind_mps": 1.9,
+          "wind_dir": "ESE",
+          "condition": "Smog"
+        },
+        {
+          "time": "2026-12-29 21:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 13,
+          "wind_mps": 1.7,
+          "wind_dir": "SE",
+          "condition": "Smoky haze"
+        },
+        {
+          "time": "2026-12-29 22:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 14,
+          "wind_mps": 1.8,
+          "wind_dir": "SSE",
+          "condition": "Haze"
+        },
+        {
+          "time": "2026-12-29 23:00",
+          "rain_mm": 0.0,
+          "chance_of_rain_pct": 18,
+          "wind_mps": 1.9,
+          "wind_dir": "SSE",
+          "condition": "Haze"
         }
       ]
     },
@@ -3023,12 +3023,12 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-27 00:15"
+        "localtime": "2026-12-27 02:58"
       },
       "current": {
-        "last_updated": "2026-12-27 00:00",
+        "last_updated": "2026-12-27 02:45",
         "rain_mm": 0.0,
-        "wind_mps": 1.4,
+        "wind_mps": 1.7,
         "wind_dir": "N",
         "condition": "Clear"
       },
@@ -3624,10 +3624,10 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-27 00:15"
+        "localtime": "2026-12-27 02:58"
       },
       "current": {
-        "last_updated": "2026-12-27 00:00",
+        "last_updated": "2026-12-27 02:45",
         "rain_mm": 0.0,
         "wind_mps": 3.4,
         "wind_dir": "NE",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-26T16:15:20.733882+00:00"
+  "generated_at_utc": "2026-12-26T18:58:50.814722+00:00"
 }
