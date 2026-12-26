@@ -18,12 +18,12 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-27 06:54"
+        "localtime": "2026-12-27 07:59"
       },
       "current": {
-        "last_updated": "2026-12-27 06:45",
+        "last_updated": "2026-12-27 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 3.2,
+        "wind_mps": 3.1,
         "wind_dir": "WNW",
         "condition": "Smoky haze"
       },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-27 06:54"
+        "localtime": "2026-12-27 07:59"
       },
       "current": {
-        "last_updated": "2026-12-27 06:45",
+        "last_updated": "2026-12-27 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.1,
+        "wind_mps": 1.8,
         "wind_dir": "W",
         "condition": "Smoky haze"
       },
@@ -1220,14 +1220,14 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-27 07:54"
+        "localtime": "2026-12-27 08:59"
       },
       "current": {
-        "last_updated": "2026-12-27 07:45",
+        "last_updated": "2026-12-27 08:45",
         "rain_mm": 0.0,
         "wind_mps": 1.0,
-        "wind_dir": "NNE",
-        "condition": "Clear"
+        "wind_dir": "ENE",
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -1298,7 +1298,7 @@
           "time": "2026-12-27 08:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 0,
-          "wind_mps": 0.9,
+          "wind_mps": 1.0,
           "wind_dir": "ENE",
           "condition": "Sunny"
         },
@@ -1821,11 +1821,11 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-27 06:54"
+        "localtime": "2026-12-27 07:59"
       },
       "current": {
-        "last_updated": "2026-12-27 06:45",
-        "rain_mm": 0.14,
+        "last_updated": "2026-12-27 07:45",
+        "rain_mm": 0.11,
         "wind_mps": 2.0,
         "wind_dir": "ENE",
         "condition": "Patchy rain nearby"
@@ -2422,10 +2422,10 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-27 05:54"
+        "localtime": "2026-12-27 06:59"
       },
       "current": {
-        "last_updated": "2026-12-27 05:45",
+        "last_updated": "2026-12-27 06:45",
         "rain_mm": 0.0,
         "wind_mps": 2.8,
         "wind_dir": "NNE",
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-27 06:54"
+        "localtime": "2026-12-27 07:59"
       },
       "current": {
-        "last_updated": "2026-12-27 06:45",
+        "last_updated": "2026-12-27 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 1.8,
-        "wind_dir": "N",
-        "condition": "Clear"
+        "wind_mps": 2.0,
+        "wind_dir": "NNE",
+        "condition": "Sunny"
       },
       "hourly_forecast": [
         {
@@ -3624,12 +3624,12 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-27 06:54"
+        "localtime": "2026-12-27 07:59"
       },
       "current": {
-        "last_updated": "2026-12-27 06:45",
+        "last_updated": "2026-12-27 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 1.4,
+        "wind_mps": 1.1,
         "wind_dir": "N",
         "condition": "Clear"
       },
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-26T22:54:52.808151+00:00"
+  "generated_at_utc": "2026-12-26T23:59:50.466479+00:00"
 }
