@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.71.0-NARRA-NO-FLIGHT",
-  "generated_at_utc": "2026-12-26T08:31:57.179868+00:00",
+  "generated_at_utc": "2026-12-26T09:01:50.549867+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T01:28:20.481839+00:00",
-    "weather": "2026-12-26T06:54:19.012234+00:00",
-    "risk": "2026-12-26T07:41:02.152056+00:00"
+    "weather": "2026-12-26T09:01:50.401608+00:00",
+    "risk": "2026-12-26T09:01:50.462568+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-26T15:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T01:28:20.481839+00:00",
-    "weather_updated_at_utc": "2026-12-26T06:54:19.012234+00:00",
-    "impact_updated_at_utc": "2026-12-26T07:20:16.729549+00:00",
-    "risk_updated_at_utc": "2026-12-26T07:41:02.152056+00:00",
+    "weather_updated_at_utc": "2026-12-26T09:01:50.401608+00:00",
+    "impact_updated_at_utc": "2026-12-26T09:01:48.829444+00:00",
+    "risk_updated_at_utc": "2026-12-26T09:01:50.462568+00:00",
     "risk_version": "6.7-CURRENT-WEATHER"
   },
   "typhoon": {
@@ -57,15 +57,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 14:45",
+        "last_updated": "2026-12-26 16:45",
         "rain_mm": 0.0,
-        "wind_mps": 5.4
+        "wind_mps": 4.6
       },
       "forecast_72h": {
         "max_rain_mm": 0.0,
-        "max_rain_time": "2026-12-26 14:45",
+        "max_rain_time": "2026-12-26 16:45",
         "max_wind_mps": 5.4,
-        "max_wind_time": "2026-12-26 14:45"
+        "max_wind_time": "2026-12-26 11:00"
       }
     },
     "PVG": {
@@ -84,13 +84,13 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 14:45",
+        "last_updated": "2026-12-26 16:45",
         "rain_mm": 0.0,
-        "wind_mps": 4.9
+        "wind_mps": 4.6
       },
       "forecast_72h": {
         "max_rain_mm": 0.0,
-        "max_rain_time": "2026-12-26 14:45",
+        "max_rain_time": "2026-12-26 16:45",
         "max_wind_mps": 5.3,
         "max_wind_time": "2026-12-26 00:00"
       }
@@ -111,13 +111,13 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 15:45",
+        "last_updated": "2026-12-26 17:45",
         "rain_mm": 0.0,
-        "wind_mps": 6.4
+        "wind_mps": 5.1
       },
       "forecast_72h": {
-        "max_rain_mm": 0.62,
-        "max_rain_time": "2026-12-27 20:00",
+        "max_rain_mm": 0.51,
+        "max_rain_time": "2026-12-27 15:00",
         "max_wind_mps": 7.7,
         "max_wind_time": "2026-12-26 01:00"
       }
@@ -138,14 +138,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 14:45",
+        "last_updated": "2026-12-26 16:45",
         "rain_mm": 0.03,
-        "wind_mps": 2.3
+        "wind_mps": 3.9
       },
       "forecast_72h": {
-        "max_rain_mm": 0.24,
-        "max_rain_time": "2026-12-28 10:00",
-        "max_wind_mps": 4.7,
+        "max_rain_mm": 0.6,
+        "max_rain_time": "2026-12-28 11:00",
+        "max_wind_mps": 4.5,
         "max_wind_time": "2026-12-27 14:00"
       }
     },
@@ -165,15 +165,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 13:45",
+        "last_updated": "2026-12-26 15:45",
         "rain_mm": 0.0,
-        "wind_mps": 5.1
+        "wind_mps": 4.5
       },
       "forecast_72h": {
         "max_rain_mm": 0.0,
-        "max_rain_time": "2026-12-26 13:45",
-        "max_wind_mps": 5.7,
-        "max_wind_time": "2026-12-26 10:00"
+        "max_rain_time": "2026-12-26 15:45",
+        "max_wind_mps": 5.5,
+        "max_wind_time": "2026-12-26 11:00"
       }
     },
     "CRK": {
@@ -192,15 +192,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 14:45",
-        "rain_mm": 0.02,
-        "wind_mps": 3.2
+        "last_updated": "2026-12-26 17:00",
+        "rain_mm": 0.01,
+        "wind_mps": 3.8
       },
       "forecast_72h": {
-        "max_rain_mm": 0.16,
+        "max_rain_mm": 0.12,
         "max_rain_time": "2026-12-28 14:00",
-        "max_wind_mps": 4.1,
-        "max_wind_time": "2026-12-27 13:00"
+        "max_wind_mps": 4.6,
+        "max_wind_time": "2026-12-27 14:00"
       }
     }
   },
