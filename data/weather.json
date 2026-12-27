@@ -18,13 +18,13 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-27 17:07"
+        "localtime": "2026-12-27 21:56"
       },
       "current": {
-        "last_updated": "2026-12-27 17:00",
+        "last_updated": "2026-12-27 21:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.7,
-        "wind_dir": "W",
+        "wind_mps": 2.0,
+        "wind_dir": "WSW",
         "condition": "Smoky haze"
       },
       "hourly_forecast": [
@@ -619,13 +619,13 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-27 17:07"
+        "localtime": "2026-12-27 21:56"
       },
       "current": {
-        "last_updated": "2026-12-27 17:00",
+        "last_updated": "2026-12-27 21:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.2,
-        "wind_dir": "WSW",
+        "wind_mps": 2.0,
+        "wind_dir": "SW",
         "condition": "Smoky haze"
       },
       "hourly_forecast": [
@@ -1220,12 +1220,12 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-27 18:07"
+        "localtime": "2026-12-27 22:56"
       },
       "current": {
-        "last_updated": "2026-12-27 18:00",
-        "rain_mm": 0.03,
-        "wind_mps": 5.6,
+        "last_updated": "2026-12-27 22:45",
+        "rain_mm": 0.06,
+        "wind_mps": 5.9,
         "wind_dir": "W",
         "condition": "Light snow showers"
       },
@@ -1816,58 +1816,58 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "San Dionisio",
-        "region": "Rizal",
+        "name": "Moonwalk Ii",
+        "region": "Misamis Oriental",
         "country": "Philippines",
-        "lat": 14.492,
-        "lon": 120.988,
-        "localtime": "2026-12-27 17:07"
+        "lat": 14.5,
+        "lon": 121.019,
+        "localtime": "2026-12-27 21:56"
       },
       "current": {
-        "last_updated": "2026-12-27 17:00",
-        "rain_mm": 0.01,
-        "wind_mps": 3.4,
+        "last_updated": "2026-12-27 21:45",
+        "rain_mm": 0.03,
+        "wind_mps": 2.0,
         "wind_dir": "NE",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
           "time": "2026-12-27 00:00",
-          "rain_mm": 0.0,
-          "chance_of_rain_pct": 19,
-          "wind_mps": 2.6,
+          "rain_mm": 0.05,
+          "chance_of_rain_pct": 23,
+          "wind_mps": 2.5,
           "wind_dir": "E",
-          "condition": "Overcast"
+          "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 01:00",
-          "rain_mm": 0.01,
-          "chance_of_rain_pct": 21,
-          "wind_mps": 2.2,
-          "wind_dir": "E",
+          "rain_mm": 0.05,
+          "chance_of_rain_pct": 25,
+          "wind_mps": 2.1,
+          "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 02:00",
-          "rain_mm": 0.03,
-          "chance_of_rain_pct": 23,
-          "wind_mps": 1.8,
-          "wind_dir": "E",
+          "rain_mm": 0.08,
+          "chance_of_rain_pct": 27,
+          "wind_mps": 1.9,
+          "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 03:00",
-          "rain_mm": 0.05,
-          "chance_of_rain_pct": 27,
-          "wind_mps": 1.8,
+          "rain_mm": 0.08,
+          "chance_of_rain_pct": 30,
+          "wind_mps": 1.9,
           "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 04:00",
-          "rain_mm": 0.08,
-          "chance_of_rain_pct": 28,
-          "wind_mps": 2.0,
+          "rain_mm": 0.1,
+          "chance_of_rain_pct": 30,
+          "wind_mps": 2.1,
           "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
@@ -1881,7 +1881,7 @@
         },
         {
           "time": "2026-12-27 06:00",
-          "rain_mm": 0.09,
+          "rain_mm": 0.08,
           "chance_of_rain_pct": 20,
           "wind_mps": 2.4,
           "wind_dir": "E",
@@ -1889,7 +1889,7 @@
         },
         {
           "time": "2026-12-27 07:00",
-          "rain_mm": 0.09,
+          "rain_mm": 0.08,
           "chance_of_rain_pct": 19,
           "wind_mps": 2.4,
           "wind_dir": "E",
@@ -1897,7 +1897,7 @@
         },
         {
           "time": "2026-12-27 08:00",
-          "rain_mm": 0.1,
+          "rain_mm": 0.09,
           "chance_of_rain_pct": 19,
           "wind_mps": 2.4,
           "wind_dir": "E",
@@ -1905,63 +1905,63 @@
         },
         {
           "time": "2026-12-27 09:00",
-          "rain_mm": 0.2,
+          "rain_mm": 0.18,
           "chance_of_rain_pct": 22,
-          "wind_mps": 2.7,
+          "wind_mps": 2.8,
           "wind_dir": "ENE",
           "condition": "Light rain shower"
         },
         {
           "time": "2026-12-27 10:00",
-          "rain_mm": 0.35,
+          "rain_mm": 0.32,
           "chance_of_rain_pct": 36,
-          "wind_mps": 3.1,
+          "wind_mps": 3.2,
           "wind_dir": "ENE",
           "condition": "Light rain shower"
         },
         {
           "time": "2026-12-27 11:00",
-          "rain_mm": 0.13,
+          "rain_mm": 0.11,
           "chance_of_rain_pct": 19,
-          "wind_mps": 2.8,
+          "wind_mps": 3.0,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 12:00",
-          "rain_mm": 0.12,
-          "chance_of_rain_pct": 19,
-          "wind_mps": 3.4,
+          "rain_mm": 0.1,
+          "chance_of_rain_pct": 18,
+          "wind_mps": 3.6,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 13:00",
-          "rain_mm": 0.16,
-          "chance_of_rain_pct": 22,
-          "wind_mps": 4.0,
+          "rain_mm": 0.15,
+          "chance_of_rain_pct": 21,
+          "wind_mps": 4.2,
           "wind_dir": "NE",
-          "condition": "Light rain shower"
+          "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 14:00",
-          "rain_mm": 0.18,
-          "chance_of_rain_pct": 23,
-          "wind_mps": 4.5,
+          "rain_mm": 0.16,
+          "chance_of_rain_pct": 22,
+          "wind_mps": 4.6,
           "wind_dir": "NE",
           "condition": "Patchy light drizzle"
         },
         {
           "time": "2026-12-27 15:00",
-          "rain_mm": 0.1,
+          "rain_mm": 0.09,
           "chance_of_rain_pct": 17,
-          "wind_mps": 4.1,
+          "wind_mps": 4.2,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-27 16:00",
-          "rain_mm": 0.06,
+          "rain_mm": 0.05,
           "chance_of_rain_pct": 17,
           "wind_mps": 3.8,
           "wind_dir": "NE",
@@ -1978,8 +1978,8 @@
         {
           "time": "2026-12-27 18:00",
           "rain_mm": 0.02,
-          "chance_of_rain_pct": 16,
-          "wind_mps": 2.8,
+          "chance_of_rain_pct": 11,
+          "wind_mps": 2.9,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -1987,7 +1987,7 @@
           "time": "2026-12-27 19:00",
           "rain_mm": 0.01,
           "chance_of_rain_pct": 11,
-          "wind_mps": 2.3,
+          "wind_mps": 2.4,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -1995,7 +1995,7 @@
           "time": "2026-12-27 20:00",
           "rain_mm": 0.03,
           "chance_of_rain_pct": 13,
-          "wind_mps": 2.0,
+          "wind_mps": 2.1,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -2003,7 +2003,7 @@
           "time": "2026-12-27 21:00",
           "rain_mm": 0.03,
           "chance_of_rain_pct": 15,
-          "wind_mps": 1.9,
+          "wind_mps": 2.0,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -2011,7 +2011,7 @@
           "time": "2026-12-27 22:00",
           "rain_mm": 0.03,
           "chance_of_rain_pct": 16,
-          "wind_mps": 1.6,
+          "wind_mps": 1.7,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -2019,7 +2019,7 @@
           "time": "2026-12-27 23:00",
           "rain_mm": 0.05,
           "chance_of_rain_pct": 17,
-          "wind_mps": 1.5,
+          "wind_mps": 1.6,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
@@ -2027,61 +2027,61 @@
           "time": "2026-12-28 00:00",
           "rain_mm": 0.06,
           "chance_of_rain_pct": 19,
-          "wind_mps": 1.4,
+          "wind_mps": 1.6,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 01:00",
-          "rain_mm": 0.11,
+          "rain_mm": 0.1,
           "chance_of_rain_pct": 25,
-          "wind_mps": 1.4,
+          "wind_mps": 1.6,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 02:00",
           "rain_mm": 0.08,
-          "chance_of_rain_pct": 25,
-          "wind_mps": 1.5,
+          "chance_of_rain_pct": 24,
+          "wind_mps": 1.6,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 03:00",
-          "rain_mm": 0.17,
-          "chance_of_rain_pct": 29,
-          "wind_mps": 1.4,
+          "rain_mm": 0.16,
+          "chance_of_rain_pct": 28,
+          "wind_mps": 1.5,
           "wind_dir": "NE",
           "condition": "Patchy light drizzle"
         },
         {
           "time": "2026-12-28 04:00",
-          "rain_mm": 0.26,
-          "chance_of_rain_pct": 36,
-          "wind_mps": 1.4,
-          "wind_dir": "ENE",
+          "rain_mm": 0.25,
+          "chance_of_rain_pct": 35,
+          "wind_mps": 1.5,
+          "wind_dir": "NE",
           "condition": "Patchy light drizzle"
         },
         {
           "time": "2026-12-28 05:00",
-          "rain_mm": 0.3,
-          "chance_of_rain_pct": 38,
-          "wind_mps": 1.4,
-          "wind_dir": "ENE",
-          "condition": "Patchy light drizzle"
-        },
-        {
-          "time": "2026-12-28 06:00",
-          "rain_mm": 0.27,
-          "chance_of_rain_pct": 36,
+          "rain_mm": 0.28,
+          "chance_of_rain_pct": 37,
           "wind_mps": 1.4,
           "wind_dir": "NE",
           "condition": "Patchy light drizzle"
         },
         {
+          "time": "2026-12-28 06:00",
+          "rain_mm": 0.26,
+          "chance_of_rain_pct": 36,
+          "wind_mps": 1.5,
+          "wind_dir": "NE",
+          "condition": "Patchy light drizzle"
+        },
+        {
           "time": "2026-12-28 07:00",
-          "rain_mm": 0.14,
+          "rain_mm": 0.15,
           "chance_of_rain_pct": 25,
           "wind_mps": 1.6,
           "wind_dir": "NE",
@@ -2089,24 +2089,24 @@
         },
         {
           "time": "2026-12-28 08:00",
-          "rain_mm": 0.04,
-          "chance_of_rain_pct": 21,
-          "wind_mps": 1.6,
+          "rain_mm": 0.06,
+          "chance_of_rain_pct": 22,
+          "wind_mps": 1.7,
           "wind_dir": "NE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 09:00",
-          "rain_mm": 0.05,
-          "chance_of_rain_pct": 23,
+          "rain_mm": 0.06,
+          "chance_of_rain_pct": 21,
           "wind_mps": 1.8,
           "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 10:00",
-          "rain_mm": 0.08,
-          "chance_of_rain_pct": 22,
+          "rain_mm": 0.09,
+          "chance_of_rain_pct": 20,
           "wind_mps": 2.1,
           "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
@@ -2114,38 +2114,38 @@
         {
           "time": "2026-12-28 11:00",
           "rain_mm": 0.14,
-          "chance_of_rain_pct": 24,
-          "wind_mps": 2.3,
+          "chance_of_rain_pct": 21,
+          "wind_mps": 2.4,
           "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 12:00",
-          "rain_mm": 0.18,
-          "chance_of_rain_pct": 23,
-          "wind_mps": 2.5,
+          "rain_mm": 0.17,
+          "chance_of_rain_pct": 24,
+          "wind_mps": 2.6,
           "wind_dir": "ENE",
-          "condition": "Patchy rain nearby"
+          "condition": "Patchy light drizzle"
         },
         {
           "time": "2026-12-28 13:00",
-          "rain_mm": 0.3,
-          "chance_of_rain_pct": 25,
-          "wind_mps": 2.7,
+          "rain_mm": 0.28,
+          "chance_of_rain_pct": 24,
+          "wind_mps": 2.8,
           "wind_dir": "ENE",
           "condition": "Patchy light drizzle"
         },
         {
           "time": "2026-12-28 14:00",
-          "rain_mm": 0.31,
-          "chance_of_rain_pct": 36,
+          "rain_mm": 0.29,
+          "chance_of_rain_pct": 22,
           "wind_mps": 3.1,
           "wind_dir": "ENE",
           "condition": "Light rain shower"
         },
         {
           "time": "2026-12-28 15:00",
-          "rain_mm": 0.21,
+          "rain_mm": 0.2,
           "chance_of_rain_pct": 25,
           "wind_mps": 3.3,
           "wind_dir": "ENE",
@@ -2153,25 +2153,25 @@
         },
         {
           "time": "2026-12-28 16:00",
-          "rain_mm": 0.1,
+          "rain_mm": 0.09,
           "chance_of_rain_pct": 17,
           "wind_mps": 3.6,
-          "wind_dir": "E",
+          "wind_dir": "ENE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 17:00",
           "rain_mm": 0.01,
-          "chance_of_rain_pct": 13,
-          "wind_mps": 3.8,
+          "chance_of_rain_pct": 14,
+          "wind_mps": 3.7,
           "wind_dir": "E",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-28 18:00",
           "rain_mm": 0.01,
-          "chance_of_rain_pct": 13,
-          "wind_mps": 3.5,
+          "chance_of_rain_pct": 16,
+          "wind_mps": 3.3,
           "wind_dir": "E",
           "condition": "Patchy rain nearby"
         },
@@ -2179,7 +2179,7 @@
           "time": "2026-12-28 19:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 7,
-          "wind_mps": 3.3,
+          "wind_mps": 3.1,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2187,7 +2187,7 @@
           "time": "2026-12-28 20:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 8,
-          "wind_mps": 3.2,
+          "wind_mps": 2.9,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2195,15 +2195,15 @@
           "time": "2026-12-28 21:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 3.2,
-          "wind_dir": "ESE",
+          "wind_mps": 2.9,
+          "wind_dir": "E",
           "condition": "Clear"
         },
         {
           "time": "2026-12-28 22:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 3.2,
+          "wind_mps": 2.9,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2211,7 +2211,7 @@
           "time": "2026-12-28 23:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 3.0,
+          "wind_mps": 2.7,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2219,7 +2219,7 @@
           "time": "2026-12-29 00:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 2.7,
+          "wind_mps": 2.4,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2227,7 +2227,7 @@
           "time": "2026-12-29 01:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.5,
+          "wind_mps": 2.3,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2235,7 +2235,7 @@
           "time": "2026-12-29 02:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.4,
+          "wind_mps": 2.2,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2243,7 +2243,7 @@
           "time": "2026-12-29 03:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.3,
+          "wind_mps": 2.1,
           "wind_dir": "E",
           "condition": "Clear"
         },
@@ -2251,15 +2251,15 @@
           "time": "2026-12-29 04:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.2,
-          "wind_dir": "E",
+          "wind_mps": 2.0,
+          "wind_dir": "ENE",
           "condition": "Clear"
         },
         {
           "time": "2026-12-29 05:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.1,
+          "wind_mps": 2.0,
           "wind_dir": "ENE",
           "condition": "Clear"
         },
@@ -2267,7 +2267,7 @@
           "time": "2026-12-29 06:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.0,
+          "wind_mps": 1.9,
           "wind_dir": "ENE",
           "condition": "Clear"
         },
@@ -2275,7 +2275,7 @@
           "time": "2026-12-29 07:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 2.0,
+          "wind_mps": 1.9,
           "wind_dir": "ENE",
           "condition": "Sunny"
         },
@@ -2283,31 +2283,31 @@
           "time": "2026-12-29 08:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 8,
-          "wind_mps": 1.9,
+          "wind_mps": 1.8,
           "wind_dir": "ENE",
           "condition": "Sunny"
         },
         {
           "time": "2026-12-29 09:00",
           "rain_mm": 0.02,
-          "chance_of_rain_pct": 17,
-          "wind_mps": 2.1,
+          "chance_of_rain_pct": 18,
+          "wind_mps": 1.9,
           "wind_dir": "E",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-29 10:00",
-          "rain_mm": 0.05,
+          "rain_mm": 0.04,
           "chance_of_rain_pct": 15,
-          "wind_mps": 2.5,
+          "wind_mps": 2.3,
           "wind_dir": "E",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-29 11:00",
-          "rain_mm": 0.07,
+          "rain_mm": 0.06,
           "chance_of_rain_pct": 17,
-          "wind_mps": 3.0,
+          "wind_mps": 2.8,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
@@ -2315,7 +2315,7 @@
           "time": "2026-12-29 12:00",
           "rain_mm": 0.07,
           "chance_of_rain_pct": 17,
-          "wind_mps": 3.7,
+          "wind_mps": 3.4,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
@@ -2323,7 +2323,7 @@
           "time": "2026-12-29 13:00",
           "rain_mm": 0.08,
           "chance_of_rain_pct": 17,
-          "wind_mps": 4.4,
+          "wind_mps": 4.0,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
@@ -2331,7 +2331,7 @@
           "time": "2026-12-29 14:00",
           "rain_mm": 0.09,
           "chance_of_rain_pct": 17,
-          "wind_mps": 4.6,
+          "wind_mps": 4.3,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
@@ -2339,15 +2339,15 @@
           "time": "2026-12-29 15:00",
           "rain_mm": 0.06,
           "chance_of_rain_pct": 17,
-          "wind_mps": 4.9,
+          "wind_mps": 4.6,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
         {
           "time": "2026-12-29 16:00",
           "rain_mm": 0.03,
-          "chance_of_rain_pct": 12,
-          "wind_mps": 5.3,
+          "chance_of_rain_pct": 11,
+          "wind_mps": 4.9,
           "wind_dir": "ESE",
           "condition": "Patchy rain nearby"
         },
@@ -2355,7 +2355,7 @@
           "time": "2026-12-29 17:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 5.4,
+          "wind_mps": 5.1,
           "wind_dir": "ESE",
           "condition": "Cloudy"
         },
@@ -2363,7 +2363,7 @@
           "time": "2026-12-29 18:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 5.1,
+          "wind_mps": 4.8,
           "wind_dir": "ESE",
           "condition": "Partly Cloudy"
         },
@@ -2371,7 +2371,7 @@
           "time": "2026-12-29 19:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 13,
-          "wind_mps": 4.8,
+          "wind_mps": 4.5,
           "wind_dir": "ESE",
           "condition": "Cloudy"
         },
@@ -2379,23 +2379,23 @@
           "time": "2026-12-29 20:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 19,
-          "wind_mps": 4.4,
+          "wind_mps": 4.2,
           "wind_dir": "ESE",
           "condition": "Overcast"
         },
         {
           "time": "2026-12-29 21:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 20,
-          "wind_mps": 4.3,
+          "chance_of_rain_pct": 19,
+          "wind_mps": 4.0,
           "wind_dir": "ESE",
           "condition": "Overcast"
         },
         {
           "time": "2026-12-29 22:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 21,
-          "wind_mps": 4.1,
+          "chance_of_rain_pct": 20,
+          "wind_mps": 3.8,
           "wind_dir": "ESE",
           "condition": "Overcast"
         },
@@ -2403,7 +2403,7 @@
           "time": "2026-12-29 23:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 19,
-          "wind_mps": 3.8,
+          "wind_mps": 3.5,
           "wind_dir": "ESE",
           "condition": "Cloudy"
         }
@@ -2417,19 +2417,19 @@
         "lon": 105.807
       },
       "resolved_location": {
-        "name": "Noi Bai",
+        "name": "Huong Gia",
         "region": "",
         "country": "Vietnam",
-        "lat": 21.217,
-        "lon": 105.817,
-        "localtime": "2026-12-27 16:07"
+        "lat": 21.2,
+        "lon": 105.8,
+        "localtime": "2026-12-27 20:56"
       },
       "current": {
-        "last_updated": "2026-12-27 16:00",
+        "last_updated": "2026-12-27 20:45",
         "rain_mm": 0.0,
         "wind_mps": 1.0,
-        "wind_dir": "NE",
-        "condition": "Partly Cloudy"
+        "wind_dir": "SE",
+        "condition": "Smoky haze"
       },
       "hourly_forecast": [
         {
@@ -2564,7 +2564,7 @@
           "time": "2026-12-27 16:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 2,
-          "wind_mps": 1.0,
+          "wind_mps": 0.8,
           "wind_dir": "NE",
           "condition": "Partly Cloudy"
         },
@@ -2596,7 +2596,7 @@
           "time": "2026-12-27 20:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 3,
-          "wind_mps": 0.9,
+          "wind_mps": 1.0,
           "wind_dir": "SE",
           "condition": "Smoky haze"
         },
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-27 17:07"
+        "localtime": "2026-12-27 21:56"
       },
       "current": {
-        "last_updated": "2026-12-27 17:00",
-        "rain_mm": 0.01,
-        "wind_mps": 3.5,
-        "wind_dir": "ENE",
-        "condition": "Patchy rain nearby"
+        "last_updated": "2026-12-27 21:45",
+        "rain_mm": 0.0,
+        "wind_mps": 1.7,
+        "wind_dir": "NE",
+        "condition": "Partly Cloudy"
       },
       "hourly_forecast": [
         {
@@ -3624,14 +3624,14 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-27 17:07"
+        "localtime": "2026-12-27 21:56"
       },
       "current": {
-        "last_updated": "2026-12-27 17:00",
+        "last_updated": "2026-12-27 21:45",
         "rain_mm": 0.0,
-        "wind_mps": 1.7,
-        "wind_dir": "NE",
-        "condition": "Sunny"
+        "wind_mps": 1.8,
+        "wind_dir": "E",
+        "condition": "Smoky haze"
       },
       "hourly_forecast": [
         {
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-27T09:07:26.505993+00:00"
+  "generated_at_utc": "2026-12-27T13:56:40.402828+00:00"
 }
