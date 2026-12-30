@@ -18,12 +18,12 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-30 10:11"
+        "localtime": "2026-12-30 11:36"
       },
       "current": {
-        "last_updated": "2026-12-30 10:00",
+        "last_updated": "2026-12-30 11:30",
         "rain_mm": 0.0,
-        "wind_mps": 3.2,
+        "wind_mps": 2.8,
         "wind_dir": "SE",
         "condition": "Mist"
       },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-30 10:11"
+        "localtime": "2026-12-30 11:36"
       },
       "current": {
-        "last_updated": "2026-12-30 10:00",
+        "last_updated": "2026-12-30 11:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.9,
+        "wind_mps": 1.7,
         "wind_dir": "ESE",
         "condition": "Smoky haze"
       },
@@ -1220,13 +1220,13 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2026-12-30 11:11"
+        "localtime": "2026-12-30 12:36"
       },
       "current": {
-        "last_updated": "2026-12-30 11:00",
+        "last_updated": "2026-12-30 12:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.7,
-        "wind_dir": "SE",
+        "wind_mps": 1.6,
+        "wind_dir": "SSE",
         "condition": "Overcast"
       },
       "hourly_forecast": [
@@ -1821,12 +1821,12 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-30 10:11"
+        "localtime": "2026-12-30 11:36"
       },
       "current": {
-        "last_updated": "2026-12-30 10:00",
-        "rain_mm": 0.04,
-        "wind_mps": 2.9,
+        "last_updated": "2026-12-30 11:15",
+        "rain_mm": 0.05,
+        "wind_mps": 3.1,
         "wind_dir": "ESE",
         "condition": "Patchy rain nearby"
       },
@@ -2422,14 +2422,14 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2026-12-30 09:11"
+        "localtime": "2026-12-30 10:36"
       },
       "current": {
-        "last_updated": "2026-12-30 09:00",
+        "last_updated": "2026-12-30 10:30",
         "rain_mm": 0.0,
         "wind_mps": 1.0,
-        "wind_dir": "SE",
-        "condition": "Smoky haze"
+        "wind_dir": "SSE",
+        "condition": "Partly Cloudy"
       },
       "hourly_forecast": [
         {
@@ -2507,16 +2507,16 @@
         {
           "time": "2026-12-30 09:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 15,
-          "wind_mps": 1.0,
-          "wind_dir": "SE",
+          "chance_of_rain_pct": 17,
+          "wind_mps": 0.5,
+          "wind_dir": "ESE",
           "condition": "Smoky haze"
         },
         {
           "time": "2026-12-30 10:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 12,
-          "wind_mps": 0.7,
+          "wind_mps": 1.0,
           "wind_dir": "SSE",
           "condition": "Partly Cloudy"
         },
@@ -3023,13 +3023,13 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-30 10:11"
+        "localtime": "2026-12-30 11:36"
       },
       "current": {
-        "last_updated": "2026-12-30 10:00",
-        "rain_mm": 0.03,
-        "wind_mps": 2.0,
-        "wind_dir": "E",
+        "last_updated": "2026-12-30 11:30",
+        "rain_mm": 0.04,
+        "wind_mps": 2.6,
+        "wind_dir": "ESE",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -3624,12 +3624,12 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-30 10:11"
+        "localtime": "2026-12-30 11:36"
       },
       "current": {
-        "last_updated": "2026-12-30 10:00",
+        "last_updated": "2026-12-30 11:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.7,
+        "wind_mps": 1.8,
         "wind_dir": "SSE",
         "condition": "Smoky haze"
       },
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-30T02:11:05.199307+00:00"
+  "generated_at_utc": "2026-12-30T03:36:21.884529+00:00"
 }
