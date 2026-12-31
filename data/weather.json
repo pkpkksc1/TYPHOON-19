@@ -18,12 +18,12 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2027-01-01 05:40"
+        "localtime": "2027-01-01 06:09"
       },
       "current": {
-        "last_updated": "2027-01-01 05:30",
+        "last_updated": "2027-01-01 06:00",
         "rain_mm": 0.0,
-        "wind_mps": 5.2,
+        "wind_mps": 5.1,
         "wind_dir": "NNW",
         "condition": "Clear"
       },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2027-01-01 05:40"
+        "localtime": "2027-01-01 06:09"
       },
       "current": {
-        "last_updated": "2027-01-01 05:30",
+        "last_updated": "2027-01-01 06:00",
         "rain_mm": 0.0,
-        "wind_mps": 4.9,
+        "wind_mps": 4.8,
         "wind_dir": "NW",
         "condition": "Clear"
       },
@@ -1220,12 +1220,12 @@
         "country": "South Korea",
         "lat": 37.45,
         "lon": 126.417,
-        "localtime": "2027-01-01 06:40"
+        "localtime": "2027-01-01 07:09"
       },
       "current": {
-        "last_updated": "2027-01-01 06:30",
+        "last_updated": "2027-01-01 07:00",
         "rain_mm": 0.0,
-        "wind_mps": 8.5,
+        "wind_mps": 8.3,
         "wind_dir": "NW",
         "condition": "Clear"
       },
@@ -1816,17 +1816,17 @@
         "lon": 121.0198
       },
       "resolved_location": {
-        "name": "Moonwalk Ii",
-        "region": "Misamis Oriental",
+        "name": "Ebaiu",
+        "region": "Rizal",
         "country": "Philippines",
-        "lat": 14.5,
-        "lon": 121.019,
-        "localtime": "2027-01-01 05:40"
+        "lat": 14.507,
+        "lon": 120.995,
+        "localtime": "2027-01-01 06:09"
       },
       "current": {
-        "last_updated": "2027-01-01 05:30",
+        "last_updated": "2027-01-01 06:00",
         "rain_mm": 0.0,
-        "wind_mps": 1.7,
+        "wind_mps": 1.9,
         "wind_dir": "E",
         "condition": "Partly Cloudy"
       },
@@ -2417,17 +2417,17 @@
         "lon": 105.807
       },
       "resolved_location": {
-        "name": "Huong Gia",
+        "name": "Noi Bai",
         "region": "",
         "country": "Vietnam",
-        "lat": 21.2,
-        "lon": 105.8,
-        "localtime": "2027-01-01 04:40"
+        "lat": 21.217,
+        "lon": 105.817,
+        "localtime": "2027-01-01 05:09"
       },
       "current": {
-        "last_updated": "2027-01-01 04:30",
+        "last_updated": "2027-01-01 05:00",
         "rain_mm": 0.0,
-        "wind_mps": 4.8,
+        "wind_mps": 4.6,
         "wind_dir": "NNE",
         "condition": "Overcast"
       },
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2027-01-01 05:40"
+        "localtime": "2027-01-01 06:09"
       },
       "current": {
-        "last_updated": "2027-01-01 05:30",
-        "rain_mm": 0.0,
+        "last_updated": "2027-01-01 06:00",
+        "rain_mm": 0.01,
         "wind_mps": 1.0,
-        "wind_dir": "N",
-        "condition": "Mist"
+        "wind_dir": "NNE",
+        "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
@@ -3077,7 +3077,7 @@
           "time": "2027-01-01 05:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 25,
-          "wind_mps": 1.0,
+          "wind_mps": 0.9,
           "wind_dir": "N",
           "condition": "Mist"
         },
@@ -3624,12 +3624,12 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2027-01-01 05:40"
+        "localtime": "2027-01-01 06:09"
       },
       "current": {
-        "last_updated": "2027-01-01 05:30",
+        "last_updated": "2027-01-01 06:00",
         "rain_mm": 0.0,
-        "wind_mps": 2.3,
+        "wind_mps": 2.1,
         "wind_dir": "NNE",
         "condition": "Clear"
       },
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-31T21:40:03.646272+00:00"
+  "generated_at_utc": "2026-12-31T22:09:28.264725+00:00"
 }
