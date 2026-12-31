@@ -6,8 +6,8 @@
   "note_ko": "내부 물류 판단용 위험도입니다. 태풍 최접근 거리 + WeatherAPI 현재 강수/현재 풍속을 사용합니다. 72시간 최대 강수/풍속은 전망 표시용이며 위험점수에는 사용하지 않습니다. 공항 공식 결항/지연 기준이 아닙니다.",
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
-    "impact": "2026-12-31T15:41:58.953060+00:00",
-    "weather": "2026-12-31T15:42:01.298277+00:00"
+    "impact": "2026-12-31T17:49:44.415858+00:00",
+    "weather": "2026-12-31T17:49:46.893424+00:00"
   },
   "typhoon": {
     "number": "2619",
@@ -45,13 +45,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-31 23:30",
+        "current_last_updated": "2027-01-01 01:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 6.3,
-        "max_72h_rain_mm": 0.1,
-        "max_72h_rain_time": "2026-12-31 17:00",
-        "max_72h_wind_mps": 7.2,
-        "max_72h_wind_time": "2026-12-31 14:00"
+        "current_wind_mps": 5.8,
+        "max_72h_rain_mm": 0.01,
+        "max_72h_rain_time": "2027-01-03 17:00",
+        "max_72h_wind_mps": 6.1,
+        "max_72h_wind_time": "2027-01-01 00:00"
       },
       "score_detail": {
         "distance": 0,
@@ -79,13 +79,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-31 23:30",
-        "current_rain_mm": 0.02,
-        "current_wind_mps": 6.4,
-        "max_72h_rain_mm": 0.42,
-        "max_72h_rain_time": "2026-12-31 17:00",
-        "max_72h_wind_mps": 6.5,
-        "max_72h_wind_time": "2026-12-31 16:00"
+        "current_last_updated": "2027-01-01 01:30",
+        "current_rain_mm": 0.01,
+        "current_wind_mps": 5.9,
+        "max_72h_rain_mm": 0.03,
+        "max_72h_rain_time": "2027-01-01 00:00",
+        "max_72h_wind_mps": 6.1,
+        "max_72h_wind_time": "2027-01-01 00:00"
       },
       "score_detail": {
         "distance": 0,
@@ -113,13 +113,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2027-01-01 00:30",
+        "current_last_updated": "2027-01-01 02:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 9.0,
+        "current_wind_mps": 9.1,
         "max_72h_rain_mm": 0.14,
         "max_72h_rain_time": "2027-01-03 17:00",
         "max_72h_wind_mps": 9.1,
-        "max_72h_wind_time": "2027-01-01 00:00"
+        "max_72h_wind_time": "2027-01-01 02:45"
       },
       "score_detail": {
         "distance": 0,
@@ -147,9 +147,9 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-31 23:30",
+        "current_last_updated": "2027-01-01 01:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 2.8,
+        "current_wind_mps": 1.4,
         "max_72h_rain_mm": 0.6,
         "max_72h_rain_time": "2027-01-02 14:00",
         "max_72h_wind_mps": 5.7,
@@ -181,13 +181,13 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-31 22:30",
+        "current_last_updated": "2027-01-01 00:45",
         "current_rain_mm": 0.0,
-        "current_wind_mps": 3.1,
-        "max_72h_rain_mm": 0.02,
-        "max_72h_rain_time": "2026-12-31 10:00",
-        "max_72h_wind_mps": 5.2,
-        "max_72h_wind_time": "2026-12-31 16:00"
+        "current_wind_mps": 3.0,
+        "max_72h_rain_mm": 0.0,
+        "max_72h_rain_time": "2027-01-01 00:45",
+        "max_72h_wind_mps": 4.7,
+        "max_72h_wind_time": "2027-01-01 04:00"
       },
       "score_detail": {
         "distance": 20,
@@ -198,7 +198,7 @@
     "CRK": {
       "code": "CRK",
       "name_ko": "클락 국제공항",
-      "score": 0,
+      "score": 3,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
@@ -215,8 +215,8 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-31 23:30",
-        "current_rain_mm": 0.0,
+        "current_last_updated": "2027-01-01 01:45",
+        "current_rain_mm": 0.01,
         "current_wind_mps": 1.0,
         "max_72h_rain_mm": 0.23,
         "max_72h_rain_time": "2027-01-02 20:00",
@@ -225,7 +225,7 @@
       },
       "score_detail": {
         "distance": 0,
-        "rain": 0,
+        "rain": 3,
         "wind": 0
       }
     }
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-31T15:42:01.362802+00:00"
+  "generated_at_utc": "2026-12-31T17:49:46.955686+00:00"
 }
