@@ -18,13 +18,13 @@
         "country": "China",
         "lat": 31.285,
         "lon": 120.596,
-        "localtime": "2026-12-31 14:59"
+        "localtime": "2026-12-31 15:12"
       },
       "current": {
-        "last_updated": "2026-12-31 14:45",
-        "rain_mm": 0.01,
-        "wind_mps": 7.1,
-        "wind_dir": "WNW",
+        "last_updated": "2026-12-31 15:00",
+        "rain_mm": 0.09,
+        "wind_mps": 7.0,
+        "wind_dir": "NW",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -619,14 +619,14 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2026-12-31 14:59"
+        "localtime": "2026-12-31 15:12"
       },
       "current": {
-        "last_updated": "2026-12-31 14:45",
-        "rain_mm": 0.0,
-        "wind_mps": 5.8,
+        "last_updated": "2026-12-31 15:00",
+        "rain_mm": 0.1,
+        "wind_mps": 5.7,
         "wind_dir": "NW",
-        "condition": "Smoky haze"
+        "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
         {
@@ -1215,19 +1215,19 @@
         "lon": 126.4407
       },
       "resolved_location": {
-        "name": "Namni",
+        "name": "Sinbul",
         "region": "",
         "country": "South Korea",
         "lat": 37.45,
-        "lon": 126.417,
-        "localtime": "2026-12-31 15:59"
+        "lon": 126.483,
+        "localtime": "2026-12-31 16:12"
       },
       "current": {
-        "last_updated": "2026-12-31 15:45",
-        "rain_mm": 0.35,
-        "wind_mps": 4.3,
+        "last_updated": "2026-12-31 16:00",
+        "rain_mm": 0.18,
+        "wind_mps": 6.1,
         "wind_dir": "NW",
-        "condition": "Heavy snow"
+        "condition": "Moderate snow"
       },
       "hourly_forecast": [
         {
@@ -1821,13 +1821,13 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2026-12-31 14:59"
+        "localtime": "2026-12-31 15:12"
       },
       "current": {
-        "last_updated": "2026-12-31 14:45",
-        "rain_mm": 0.04,
-        "wind_mps": 1.4,
-        "wind_dir": "SSE",
+        "last_updated": "2026-12-31 15:00",
+        "rain_mm": 0.03,
+        "wind_mps": 2.3,
+        "wind_dir": "SE",
         "condition": "Patchy rain nearby"
       },
       "hourly_forecast": [
@@ -2417,17 +2417,17 @@
         "lon": 105.807
       },
       "resolved_location": {
-        "name": "Noi Bai",
+        "name": "Huong Gia",
         "region": "",
         "country": "Vietnam",
-        "lat": 21.217,
-        "lon": 105.817,
-        "localtime": "2026-12-31 13:59"
+        "lat": 21.2,
+        "lon": 105.8,
+        "localtime": "2026-12-31 14:12"
       },
       "current": {
-        "last_updated": "2026-12-31 13:45",
-        "rain_mm": 0.02,
-        "wind_mps": 3.4,
+        "last_updated": "2026-12-31 14:00",
+        "rain_mm": 0.01,
+        "wind_mps": 3.6,
         "wind_dir": "NE",
         "condition": "Patchy rain nearby"
       },
@@ -3023,13 +3023,13 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2026-12-31 14:59"
+        "localtime": "2026-12-31 15:12"
       },
       "current": {
-        "last_updated": "2026-12-31 14:45",
+        "last_updated": "2026-12-31 15:00",
         "rain_mm": 0.0,
-        "wind_mps": 1.9,
-        "wind_dir": "E",
+        "wind_mps": 1.7,
+        "wind_dir": "ESE",
         "condition": "Sunny"
       },
       "hourly_forecast": [
@@ -3624,12 +3624,12 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2026-12-31 14:59"
+        "localtime": "2026-12-31 15:15"
       },
       "current": {
-        "last_updated": "2026-12-31 14:45",
-        "rain_mm": 0.08,
-        "wind_mps": 2.6,
+        "last_updated": "2026-12-31 15:00",
+        "rain_mm": 0.05,
+        "wind_mps": 2.9,
         "wind_dir": "NNE",
         "condition": "Patchy rain nearby"
       },
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2026-12-31T06:59:10.254233+00:00"
+  "generated_at_utc": "2026-12-31T07:15:28.759277+00:00"
 }
