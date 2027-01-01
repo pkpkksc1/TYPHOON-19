@@ -13,25 +13,25 @@
         "lon": 120.5853
       },
       "resolved_location": {
-        "name": "Yangchiatsun",
+        "name": "Suzhou",
         "region": "Jiangsu",
         "country": "China",
-        "lat": 31.285,
-        "lon": 120.596,
-        "localtime": "2027-01-02 06:08"
+        "lat": 31.311,
+        "lon": 120.618,
+        "localtime": "2027-01-02 07:55"
       },
       "current": {
-        "last_updated": "2027-01-02 06:00",
+        "last_updated": "2027-01-02 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.8,
+        "wind_mps": 2.9,
         "wind_dir": "WNW",
-        "condition": "Clear"
+        "condition": "Smoky haze"
       },
       "hourly_forecast": [
         {
           "time": "2027-01-02 00:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 3,
+          "chance_of_rain_pct": 2,
           "wind_mps": 2.9,
           "wind_dir": "NW",
           "condition": "Overcast"
@@ -40,7 +40,7 @@
           "time": "2027-01-02 01:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 2,
-          "wind_mps": 3.0,
+          "wind_mps": 2.9,
           "wind_dir": "NW",
           "condition": "Cloudy"
         },
@@ -55,7 +55,7 @@
         {
           "time": "2027-01-02 03:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 1,
+          "chance_of_rain_pct": 0,
           "wind_mps": 2.8,
           "wind_dir": "NW",
           "condition": "Cloudy"
@@ -103,7 +103,7 @@
         {
           "time": "2027-01-02 09:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 3,
+          "chance_of_rain_pct": 2,
           "wind_mps": 3.7,
           "wind_dir": "WNW",
           "condition": "Smoky haze"
@@ -159,7 +159,7 @@
         {
           "time": "2027-01-02 16:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 5,
+          "chance_of_rain_pct": 6,
           "wind_mps": 3.1,
           "wind_dir": "WNW",
           "condition": "Smoky haze"
@@ -216,8 +216,8 @@
           "time": "2027-01-02 23:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 4,
-          "wind_mps": 1.4,
-          "wind_dir": "NW",
+          "wind_mps": 1.3,
+          "wind_dir": "WNW",
           "condition": "Smoky haze"
         },
         {
@@ -239,7 +239,7 @@
         {
           "time": "2027-01-03 02:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 5,
+          "chance_of_rain_pct": 4,
           "wind_mps": 1.4,
           "wind_dir": "WNW",
           "condition": "Smoky haze"
@@ -247,7 +247,7 @@
         {
           "time": "2027-01-03 03:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 5,
+          "chance_of_rain_pct": 4,
           "wind_mps": 1.4,
           "wind_dir": "WNW",
           "condition": "Smoky haze"
@@ -255,7 +255,7 @@
         {
           "time": "2027-01-03 04:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 5,
+          "chance_of_rain_pct": 4,
           "wind_mps": 1.3,
           "wind_dir": "WNW",
           "condition": "Smoky haze"
@@ -263,7 +263,7 @@
         {
           "time": "2027-01-03 05:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 5,
+          "chance_of_rain_pct": 4,
           "wind_mps": 1.2,
           "wind_dir": "W",
           "condition": "Smoky haze"
@@ -271,7 +271,7 @@
         {
           "time": "2027-01-03 06:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 7,
+          "chance_of_rain_pct": 6,
           "wind_mps": 1.3,
           "wind_dir": "W",
           "condition": "Smoky haze"
@@ -279,7 +279,7 @@
         {
           "time": "2027-01-03 07:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 9,
+          "chance_of_rain_pct": 8,
           "wind_mps": 1.3,
           "wind_dir": "W",
           "condition": "Smoky haze"
@@ -320,7 +320,7 @@
           "time": "2027-01-03 12:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 10,
-          "wind_mps": 2.6,
+          "wind_mps": 2.7,
           "wind_dir": "WSW",
           "condition": "Smoky haze"
         },
@@ -336,7 +336,7 @@
           "time": "2027-01-03 14:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 2.6,
+          "wind_mps": 2.7,
           "wind_dir": "WSW",
           "condition": "Smoky haze"
         },
@@ -360,7 +360,7 @@
           "time": "2027-01-03 17:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 12,
-          "wind_mps": 1.2,
+          "wind_mps": 1.3,
           "wind_dir": "SSW",
           "condition": "Smoky haze"
         },
@@ -432,15 +432,15 @@
           "time": "2027-01-04 02:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 11,
-          "wind_mps": 1.5,
+          "wind_mps": 1.6,
           "wind_dir": "WSW",
           "condition": "Smoky haze"
         },
         {
           "time": "2027-01-04 03:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 12,
-          "wind_mps": 1.2,
+          "chance_of_rain_pct": 13,
+          "wind_mps": 1.3,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -480,7 +480,7 @@
           "time": "2027-01-04 08:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 19,
-          "wind_mps": 1.0,
+          "wind_mps": 1.1,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -488,7 +488,7 @@
           "time": "2027-01-04 09:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 15,
-          "wind_mps": 1.2,
+          "wind_mps": 1.3,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -504,7 +504,7 @@
           "time": "2027-01-04 11:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 9,
-          "wind_mps": 1.7,
+          "wind_mps": 1.8,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -512,7 +512,7 @@
           "time": "2027-01-04 12:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 8,
-          "wind_mps": 2.1,
+          "wind_mps": 2.2,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -535,7 +535,7 @@
         {
           "time": "2027-01-04 15:00",
           "rain_mm": 0.0,
-          "chance_of_rain_pct": 6,
+          "chance_of_rain_pct": 5,
           "wind_mps": 2.3,
           "wind_dir": "W",
           "condition": "Smoky haze"
@@ -544,7 +544,7 @@
           "time": "2027-01-04 16:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 5,
-          "wind_mps": 1.7,
+          "wind_mps": 1.8,
           "wind_dir": "W",
           "condition": "Smoky haze"
         },
@@ -619,12 +619,12 @@
         "country": "China",
         "lat": 31.121,
         "lon": 121.789,
-        "localtime": "2027-01-02 06:08"
+        "localtime": "2027-01-02 07:55"
       },
       "current": {
-        "last_updated": "2027-01-02 06:00",
+        "last_updated": "2027-01-02 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.6,
+        "wind_mps": 2.4,
         "wind_dir": "WNW",
         "condition": "Smoky haze"
       },
@@ -1215,15 +1215,15 @@
         "lon": 126.4407
       },
       "resolved_location": {
-        "name": "Sammok",
+        "name": "Namni",
         "region": "",
         "country": "South Korea",
-        "lat": 37.483,
-        "lon": 126.466,
-        "localtime": "2027-01-02 07:08"
+        "lat": 37.45,
+        "lon": 126.417,
+        "localtime": "2027-01-02 08:55"
       },
       "current": {
-        "last_updated": "2027-01-02 07:00",
+        "last_updated": "2027-01-02 08:45",
         "rain_mm": 0.0,
         "wind_mps": 3.0,
         "wind_dir": "NNW",
@@ -1821,10 +1821,10 @@
         "country": "Philippines",
         "lat": 14.5,
         "lon": 121.019,
-        "localtime": "2027-01-02 06:08"
+        "localtime": "2027-01-02 07:55"
       },
       "current": {
-        "last_updated": "2027-01-02 06:00",
+        "last_updated": "2027-01-02 07:45",
         "rain_mm": 0.0,
         "wind_mps": 1.7,
         "wind_dir": "ENE",
@@ -2422,12 +2422,12 @@
         "country": "Vietnam",
         "lat": 21.217,
         "lon": 105.817,
-        "localtime": "2027-01-02 05:08"
+        "localtime": "2027-01-02 06:55"
       },
       "current": {
-        "last_updated": "2027-01-02 05:00",
+        "last_updated": "2027-01-02 06:45",
         "rain_mm": 0.0,
-        "wind_mps": 2.1,
+        "wind_mps": 2.3,
         "wind_dir": "NE",
         "condition": "Smoky haze"
       },
@@ -3023,14 +3023,14 @@
         "country": "Philippines",
         "lat": 15.183,
         "lon": 120.567,
-        "localtime": "2027-01-02 06:08"
+        "localtime": "2027-01-02 07:55"
       },
       "current": {
-        "last_updated": "2027-01-02 06:00",
+        "last_updated": "2027-01-02 07:45",
         "rain_mm": 0.0,
         "wind_mps": 1.0,
-        "wind_dir": "NNW",
-        "condition": "Cloudy"
+        "wind_dir": "N",
+        "condition": "Partly Cloudy"
       },
       "hourly_forecast": [
         {
@@ -3085,7 +3085,7 @@
           "time": "2027-01-02 06:00",
           "rain_mm": 0.0,
           "chance_of_rain_pct": 21,
-          "wind_mps": 1.0,
+          "wind_mps": 0.7,
           "wind_dir": "NNW",
           "condition": "Cloudy"
         },
@@ -3624,10 +3624,10 @@
         "country": "China",
         "lat": 22.817,
         "lon": 108.317,
-        "localtime": "2027-01-02 06:08"
+        "localtime": "2027-01-02 07:55"
       },
       "current": {
-        "last_updated": "2027-01-02 06:00",
+        "last_updated": "2027-01-02 07:45",
         "rain_mm": 0.0,
         "wind_mps": 2.3,
         "wind_dir": "NE",
@@ -4215,5 +4215,5 @@
   },
   "errors": [],
   "data_changed": true,
-  "generated_at_utc": "2027-01-01T22:08:53.120742+00:00"
+  "generated_at_utc": "2027-01-01T23:55:44.495192+00:00"
 }
